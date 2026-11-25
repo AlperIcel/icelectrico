@@ -1,5 +1,75 @@
 [
  {
+  "folge": "f013-video-neon",
+  "wort": "NEON",
+  "tool": "Higgsfield (Marketing Studio Image 2.5 Sunburst)",
+  "link": "https://higgsfield.ai",
+  "datum": "2026-11-25",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg"
+  ],
+  "seite": {
+   "thema": "Images",
+   "untertitel": "Turn a photo into a styled new image with one text prompt.",
+   "was_es_ist": "Marketing Studio Image 2.5 Sunburst is an image model from Higgsfield. You use it through the Higgsfield API. It makes images from text prompts and edits reference images. The docs don't say whether it is open source.",
+   "kann": [
+    "Make images from a text prompt alone",
+    "Edit reference images, up to 16 image URLs",
+    "Accept JPEG, PNG or WebP reference images",
+    "Choose 1k, 2k or 4k resolution",
+    "Pick aspect ratios like 1:1, 9:16 or 21:9",
+    "Use Marketing Studio presets with prompt enhancement"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Restyle a portrait",
+     "text": "You could upload a photo of yourself and describe a new scene and outfit in the prompt. The model edits the reference image."
+    },
+    {
+     "titel": "Vertical story images",
+     "text": "You could pick the 9:16 aspect ratio to get an image that fits a phone screen."
+    },
+    {
+     "titel": "Text-to-image from scratch",
+     "text": "You could skip the image URLs and just describe a scene. The model then makes the image from text only."
+    },
+    {
+     "titel": "Product shots with a preset",
+     "text": "You could add a product image and a Marketing Studio preset, then turn on prompt enhancement."
+    }
+   ],
+   "start": [
+    "Open an image model that edits photos (link below).",
+    "Upload your photo.",
+    "Paste this prompt: “Transform this photo into a cinematic portrait of the same man as a cyberpunk street racer in a rainy neon-lit Tokyo alley at night: keep his face, dark hair and beard exactly recognizable, dress him in a glossy black techwear jacket with glowing cyan trim, with magenta and cyan neon reflections on wet pavement and soft rim lighting. No text.”"
+   ],
+   "kosten": "The docs page doesn't mention pricing. You need a Higgsfield API key, so check the official site for current pricing.",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://higgsfield.ai"
+   },
+   "links": [
+    {
+     "titel": "Official website",
+     "url": "https://higgsfield.ai"
+    },
+    {
+     "titel": "Sunburst docs",
+     "url": "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md"
+    },
+    {
+     "titel": "Video generation docs",
+     "url": "https://docs.higgsfield.ai/docs/models/video-generation.md"
+    }
+   ],
+   "quellen": [
+    "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md",
+    "https://docs.higgsfield.ai/docs/models/video-generation.md"
+   ]
+  }
+ },
+ {
   "folge": "f011-portrait-renaissance",
   "wort": "RENAISSANCE",
   "tool": "Higgsfield (Marketing Studio Image 2.5 Sunburst)",
