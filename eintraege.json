@@ -1,5 +1,75 @@
 [
  {
+  "folge": "f015-portrait-mars",
+  "wort": "MARS",
+  "tool": "Higgsfield (Marketing Studio Image 2.5 Sunburst)",
+  "link": "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md",
+  "datum": "2026-11-30",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg"
+  ],
+  "seite": {
+   "thema": "Images",
+   "untertitel": "Edit a photo or make a new image from a text prompt with Higgsfield's Sunburst model.",
+   "was_es_ist": "Marketing Studio Image 2.5 Sunburst is an image model from Higgsfield. It supports text-to-image generation and image editing. The documentation does not say whether it is open source.",
+   "kann": [
+    "Create images from a text prompt (1 to 5000 characters)",
+    "Edit images using up to 16 public image URLs",
+    "Choose 1k, 2k or 4k resolution",
+    "Pick aspect ratios such as 1:1, 9:16, 16:9 or 21:9",
+    "Set quality from low up to max",
+    "Optional prompt enhancement with a Marketing Studio preset"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Selfie to astronaut portrait",
+     "text": "You could send a photo of yourself with a prompt that describes a spacesuit and a Mars landscape. The model edits the photo using your text."
+    },
+    {
+     "titel": "Vertical images for stories",
+     "text": "You could set the aspect ratio to 9:16 to get an image shaped for a phone screen."
+    },
+    {
+     "titel": "Product scene from text only",
+     "text": "You could describe a scene, like a vase on a table by a sunlit window. The model generates the image from the text alone."
+    },
+    {
+     "titel": "Sharper results for print or screens",
+     "text": "You could pick 4k resolution and a higher quality setting when you want more detail."
+    }
+   ],
+   "start": [
+    "Open an image model that edits photos (link below).",
+    "Upload your photo.",
+    "Paste this prompt: “Transform this photo into a cinematic portrait of the same man as an astronaut on Mars: keep his face, dark hair and beard exactly recognizable, dress him in a white spacesuit with the helmet off, and put a red dusty landscape behind him lit by warm low sunlight. No text.”"
+   ],
+   "kosten": "The official pages I checked do not mention pricing, so check the official site for current pricing. You need Higgsfield API credentials.",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md"
+   },
+   "links": [
+    {
+     "titel": "Sunburst model page",
+     "url": "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md"
+    },
+    {
+     "titel": "Authentication docs",
+     "url": "https://docs.higgsfield.ai/docs/authentication.md"
+    },
+    {
+     "titel": "Marketing Studio Image API",
+     "url": "https://docs.higgsfield.ai/docs/models/marketing-studio-image.md"
+    }
+   ],
+   "quellen": [
+    "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md",
+    "https://docs.higgsfield.ai/docs/authentication.md"
+   ]
+  }
+ },
+ {
   "folge": "f013-video-neon",
   "wort": "NEON",
   "tool": "Higgsfield (Marketing Studio Image 2.5 Sunburst)",
