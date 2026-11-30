@@ -1,5 +1,84 @@
 [
  {
+  "folge": "f017-showcase-omni",
+  "wort": "OMNI",
+  "tool": "OmniRogue",
+  "link": "https://omnirogue.com",
+  "datum": "2026-11-30",
+  "bilder": [],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "One app for AI video and images: Kling, Seedance and 30+ models in one place.",
+   "was_es_ist": "OmniRogue is a web app that bundles many AI video and image models under one account. You pick a model, write a prompt or upload an image, and generate. Every clip in my reel was made there.",
+   "kann": [
+    "Text to video and image to video",
+    "Kling, Seedance and 30+ more models in one subscription",
+    "Lip-sync and talking characters",
+    "AI images in the same app",
+    "One credit balance for all models"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Miniature worlds",
+     "text": "Tilt-shift scenes like a tiny wedding with moving guests and cars."
+    },
+    {
+     "titel": "Fly-throughs",
+     "text": "Camera flights from a castle outside into a room inside."
+    },
+    {
+     "titel": "Talking characters",
+     "text": "A character that speaks or sings with matching lip movement."
+    },
+    {
+     "titel": "Compare models",
+     "text": "Run the same prompt on different models and keep the best clip."
+    }
+   ],
+   "start_titel": "How to start",
+   "start": [
+    "Open OmniRogue (button above) and create an account. Through my link you get 200 bonus credits.",
+    "Pick a video model, for example Kling or Seedance.",
+    "Write what should happen in the scene, or upload a start image.",
+    "Generate, compare, download."
+   ],
+   "kosten": "Plans start at 8.99 $ for the first month (Creator), with a 14-day money-back guarantee. Check the pricing page for current prices and deals.",
+   "anbieter": {
+    "name": "OmniRogue",
+    "url": "https://omnirogue.com"
+   },
+   "links": [
+    {
+     "titel": "OmniRogue",
+     "url": "https://omnirogue.com"
+    },
+    {
+     "titel": "Pricing",
+     "url": "https://omnirogue.com/plans"
+    }
+   ],
+   "quellen": [
+    "https://omnirogue.com",
+    "https://omnirogue.com/plans",
+    "https://omnirogue.com/affiliates"
+   ],
+   "gemacht_mit": [
+    {
+     "name": "OmniRogue",
+     "rolle": "All video clips"
+    },
+    {
+     "name": "HeyGen",
+     "rolle": "Avatar"
+    },
+    {
+     "name": "ElevenLabs",
+     "rolle": "Voice"
+    }
+   ]
+  }
+ },
+ {
   "folge": "f016-swap-genjutsu",
   "wort": "SWAP",
   "tool": "Higgsfield Genjutsu",
