@@ -1,5 +1,93 @@
 [
  {
+  "folge": "f016-swap-genjutsu",
+  "wort": "SWAP",
+  "tool": "Higgsfield Genjutsu",
+  "link": "https://higgsfield.ai/genjutsu",
+  "datum": "2026-11-30",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "Swap a person or object in a real video clip. Motion, camera and light stay the same.",
+   "was_es_ist": "Genjutsu is a video tool from Higgsfield. You upload a short clip and reference photos, and it replaces one element in the clip while the rest of the footage stays as it was.",
+   "kann": [
+    "Object Swap: replace one person or object, keep everything else",
+    "Motion Transfer: keep the movement and camera, build a new scene around it",
+    "Use source clips from 4 to 30 seconds",
+    "Add up to 30 reference images (full body, outfit, hairstyle)",
+    "Optional prompt with @-references to the images",
+    "Genjutsu Lite: up to 10 images, 720p or 1080p"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Put yourself in a stunt clip",
+     "text": "Take a clip with a jump or trick and swap the rider for you, using a few full-body photos."
+    },
+    {
+     "titel": "Try a different outfit or look",
+     "text": "Keep the same shot and swap only the person's clothes or style via reference images."
+    },
+    {
+     "titel": "Same move, new place",
+     "text": "With Motion Transfer the movement and camera stay, and the scene around them changes."
+    },
+    {
+     "titel": "Swap a product",
+     "text": "Replace one object in a clip, for example a bike or a bottle, and keep the rest of the footage."
+    }
+   ],
+   "start_titel": "How I made this swap",
+   "start": [
+    "Open Higgsfield Genjutsu (button above).",
+    "Upload your clip (4 to 30 seconds).",
+    "Add photos of the new person: full body, outfit and hair help most.",
+    "Pick Object Swap and name who to replace by position or clothes, e.g. “the man on the red tricycle”.",
+    "Generate and download."
+   ],
+   "kosten": "Runs on Higgsfield credits. Check the Genjutsu page for the current price.",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://higgsfield.ai/genjutsu"
+   },
+   "links": [
+    {
+     "titel": "Genjutsu",
+     "url": "https://higgsfield.ai/genjutsu"
+    },
+    {
+     "titel": "How to use Genjutsu (help center)",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-genjutsu"
+    },
+    {
+     "titel": "Genjutsu announcement",
+     "url": "https://higgsfield.ai/blog/higgsfield-genjutsu"
+    }
+   ],
+   "quellen": [
+    "https://higgsfield.ai/genjutsu",
+    "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-genjutsu",
+    "https://higgsfield.ai/blog/higgsfield-genjutsu"
+   ],
+   "gemacht_mit": [
+    {
+     "name": "Higgsfield Genjutsu",
+     "rolle": "Character swap"
+    },
+    {
+     "name": "HeyGen",
+     "rolle": "Avatar"
+    },
+    {
+     "name": "ElevenLabs",
+     "rolle": "Voice"
+    }
+   ]
+  }
+ },
+ {
   "folge": "f015-portrait-mars",
   "wort": "MARS",
   "tool": "Higgsfield (Marketing Studio Image 2.5 Sunburst)",
