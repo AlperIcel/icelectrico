@@ -1,5 +1,62 @@
 [
  {
+  "folge": "f019-magi-preis",
+  "wort": "MAGI",
+  "tool": "MAGI-2 on Higgsfield",
+  "link": "https://higgsfield.ai",
+  "datum": "2026-12-04",
+  "bilder": [
+   "bild1.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "A new AI video model on Higgsfield: 1080p clips up to 30 seconds for a fraction of the usual price.",
+   "was_es_ist": "MAGI-2 is a new AI video model, available on Higgsfield. You write a prompt, optionally add a start image or reference images, and get up to 30 seconds of 1080p video.",
+   "kann": [
+    "Text to video and image to video",
+    "Up to 30 seconds per clip",
+    "1080p output",
+    "Start and end frames",
+    "Reference images for faces and style",
+    "About a third of the price of Seedance 2.5 in my test"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Longer scenes",
+     "text": "One 30-second shot instead of stitching short clips."
+    },
+    {
+     "titel": "Cheap tests",
+     "text": "Try a prompt on MAGI-2 first, then spend more only on the winners."
+    }
+   ],
+   "start": [
+    "Open Higgsfield with the button above.",
+    "Pick MAGI-2 in the video models.",
+    "Write your prompt or upload a start image.",
+    "Choose 9:16 for reels and the length you need."
+   ],
+   "kosten": "In my test on 3 Dec 2026, 10 seconds of MAGI-2 in 1080p cost 25 credits. The same length with Seedance 2.5 in 720p cost 70 credits. Prices can change.",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://higgsfield.ai"
+   },
+   "links": [
+    {
+     "titel": "Higgsfield",
+     "url": "https://higgsfield.ai"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "Higgsfield",
+     "rolle": "Video"
+    }
+   ]
+  }
+ },
+ {
   "folge": "f018-restore-voice",
   "wort": "RESTORE",
   "tool": "Higgsfield Marketing Studio Image 2.5 Sunburst",
