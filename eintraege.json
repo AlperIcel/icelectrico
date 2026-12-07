@@ -1,5 +1,74 @@
 [
  {
+  "folge": "f020-happywan",
+  "wort": "WAN",
+  "tool": "Happy WAN on Higgsfield",
+  "link": "https://higgsfield.ai",
+  "datum": "2026-12-07",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "New AI video model on Higgsfield: turn a rough 3D blockout and a few photos into a cinematic clip up to 45 seconds long.",
+   "was_es_ist": "Happy WAN is a new AI video model on Higgsfield. It makes videos from a prompt, and it can follow reference videos and reference images. In my reel I gave it a rough grey 3D blockout from Blender plus two photo sheets of me, and it rendered the full film in one take.",
+   "kann": [
+    "Text to video and video to video",
+    "Up to 45 seconds per clip",
+    "Up to 50 reference images and 10 reference videos",
+    "Follows the camera path of a 3D blockout",
+    "Keeps a face from reference photos",
+    "720p and 1080p output"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Blockout to film",
+     "text": "Animate simple boxes in Blender, then let Happy WAN render the real scene."
+    },
+    {
+     "titel": "You in the film",
+     "text": "Add photo sheets of your face and body as references."
+    }
+   ],
+   "start_titel": "The prompt from my reel",
+   "start": [
+    "Make a rough 3D blockout of your camera move (Blender works, free) and export it as a video.",
+    "Open Happy WAN on Higgsfield (button above).",
+    "Upload the blockout as a video reference and 1 to 2 clear photos of you as image references.",
+    "Paste: “Turn the reference 3D blockout video into a photoreal cinematic film. Follow the blockout's camera path, timing and layout exactly: one continuous take, no cuts.” Then describe what each part should look like.",
+    "Pick 9:16 or 16:9 and the same length as your blockout."
+   ],
+   "kosten": "In my test on 7 Dec 2026, 30 seconds in 720p cost 82.5 credits. Prices can change.",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://higgsfield.ai"
+   },
+   "links": [
+    {
+     "titel": "Higgsfield",
+     "url": "https://higgsfield.ai"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "Higgsfield",
+     "rolle": "Video"
+    },
+    {
+     "name": "ElevenLabs",
+     "rolle": "Voice"
+    },
+    {
+     "name": "Blender",
+     "rolle": "3D blockout",
+     "url": "https://www.blender.org"
+    }
+   ]
+  }
+ },
+ {
   "folge": "f019-magi-preis",
   "wort": "MAGI",
   "tool": "MAGI-2 on Higgsfield",
