@@ -1,5 +1,72 @@
 [
  {
+  "folge": "h-werwolf-chain",
+  "wort": "CHAIN",
+  "tool": "OmniRogue",
+  "link": "https://omnirogue.com/ref?affiliate=0a98348596fa",
+  "datum": "2026-12-08",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "Your free guide to the Seedance 2.5 workflow behind THE CHAIN, the AI werewolf film.",
+   "start_titel": "The Seedance 2.5 workflow, step by step",
+   "start": [
+    "Step 1: Start from a reference sheet, not a blank prompt. I made a sheet of the man, one of his hands, the werewolf, the forest and the cabin in ChatGPT image generation (free). A sheet prompt looks like this: \"Photorealistic location reference sheet for a live-action film: a dense old temperate forest in Central Europe… Landscape 16:9 grid of six frames, all shot like a real nature documentary on a cinema camera, natural light, muted colours…\" I used the same phrase for every location still.",
+    "Step 2: Give Seedance a first frame and describe the action by seconds. This is the real prompt for the hand close-up: \"One single continuous shot with no cuts, keeping exactly the framing of the first image. Photorealistic live-action horror film insert, 24 fps, macro close-up of a man's right hand lying on old wooden floorboards at night… Locked-off static camera, shallow depth of field. 0.0-1.0 s: the human hand lies still, only a faint tremor in the fingers… 2.5-4.5 s: in small painful jerks the finger bones lengthen, knuckles swell, the nails darken and thicken into black claws… Organic physical deformation like practical prosthetic effects, no morphing blur, no dissolve, no crossfade. Five fingers at all times, anatomically plausible… No text, no music.\" Time stamps and \"no cuts\" keep the clip calm.",
+    "Step 3: For wide shots, give a start frame AND an end frame. With only a start frame, Seedance drifted: it zoomed into the door instead of holding the shot. With both frames, the camera stayed locked and the wide shot held. This is how the house stands still while the door swings open.",
+    "Step 4: The door. The prompt for the door shot, shortened: \"One single continuous shot with no cuts, keeping exactly the framing of the first image. Photorealistic live-action horror film insert, 24 fps, close-up of the inside of an old plank cabin door at night: a long horizontal black iron LEVER handle (not a knob) and a furred werewolf claw-hand resting on it. Cold blue moonlight, deep claw scratches in the wood. Locked-off static camera. … 2.0-3.2 s: with great effort the hand presses the lever slowly all the way down, a hard metal click. 3.2-5.0 s: the door swings a few centimetres inward and stays ajar, a thin line of cold blue night light appears in the gap, faint fog drifts in… No morphing, no dissolve, no other people, no text, no music.\" First frame and last frame were both set, so it ends exactly where I wanted.",
+    "Step 5: The red eyes were not generated. In the dark doorway I added them in the edit: two glowing eyes placed over the clip, with a single blink. Whenever a detail keeps failing, composite it instead of re-rolling.",
+    "Step 6: Cut by one rule. Never cut during an action or at a sound peak, and crossfade the sound for a fraction of a second at every cut. Sound effects and music came from ElevenLabs."
+   ],
+   "was_es_ist": "THE CHAIN is a short AI werewolf film with no camera and no actors. Most of its shots were made with Seedance 2.5 on OmniRogue; the transformation master shot came from Kling 4.0, the rest was edited and scored by hand.",
+   "kann": [
+    "Describe the action by seconds and say \"no cuts\" and \"no morphing\" to get one calm continuous shot.",
+    "A start frame plus an end frame locks a wide shot. A start frame alone can drift.",
+    "Composite small details such as glowing eyes in the edit instead of generating them.",
+    "Cut in quiet moments, never during an action or a sound peak."
+   ],
+   "anwendungen": [],
+   "kosten": "",
+   "anbieter": {
+    "name": "OmniRogue",
+    "url": "https://omnirogue.com"
+   },
+   "links": [
+    {
+     "titel": "OmniRogue",
+     "url": "https://omnirogue.com"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "ChatGPT",
+     "rolle": "Reference sheets and forest stills"
+    },
+    {
+     "name": "Seedream 5.5 on Higgsfield",
+     "rolle": "Photoreal starting frames"
+    },
+    {
+     "name": "Kling 4.0 on Higgsfield",
+     "rolle": "The transformation master shot"
+    },
+    {
+     "name": "Seedance 2.5 on OmniRogue",
+     "rolle": "Forest flight, inserts, the door and the ending (most shots)"
+    },
+    {
+     "name": "ElevenLabs",
+     "rolle": "Sound effects and music"
+    }
+   ]
+  }
+ },
+ {
   "folge": "h-werwolf-wolf",
   "wort": "WOLF",
   "tool": "Higgsfield",
