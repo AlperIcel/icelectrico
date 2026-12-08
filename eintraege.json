@@ -1,5 +1,72 @@
 [
  {
+  "folge": "h-werwolf-wolf",
+  "wort": "WOLF",
+  "tool": "Higgsfield",
+  "link": "https://higgsfield.ai?fpr=alper-cda161",
+  "datum": "2026-12-08",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "Your free guide to how the AI werewolf film THE CHAIN was made, from reference sheets to the final door.",
+   "start_titel": "How THE CHAIN was made, step by step",
+   "start": [
+    "Step 1: Build reference sheets first. Before any video, I made sheets of the man, his hands, the werewolf, the forest, the cabin and the props in ChatGPT image generation (free). The man's sheet prompt starts like this: \"Create a photorealistic film costume continuity sheet of the man shown in the two attached reference sheets (face sheet and body sheet). Keep his face, hair, facial hair, skin tone and body proportions EXACTLY as in the references… Top row: five full-body views at identical scale: front, three-quarter front, profile, three-quarter back, full back view… looks like an on-set continuity photo of a live-action film. No text, no labels.\" Every later shot gets these sheets as references, so his face stays the same.",
+    "Step 2: Do the transformation in stages. The hand sheet shows the change in five steps: \"Photorealistic practical-effects continuity sheet for a live-action werewolf transformation (prosthetics, not CGI)… One row of five close-ups of his RIGHT hand, identical pose… 1) normal human hand; 2) fingernails darkened and thickened, knuckles swollen… 5) finished werewolf hand-paw: long clawed fingers, thick fur, leathery dark skin.\" I also made sheets for the back, the arm and the eye, so every shot knew which stage the body was in. Stage by stage beats one big morph.",
+    "Step 3: Make photoreal starting frames with Seedream 5.5 on Higgsfield. I fed it the face sheet, the body sheet, the stage sheet and a room picture as references, and asked for single film stills. The look came from one phrase I copied from my forest sheet: \"shot like a real nature documentary on a cinema camera, natural light, muted colours\". It made skin, wood and light look real. Hands needed a second edit pass.",
+    "Step 4: Let Kling 4.0 on Higgsfield do the master shot. One image-to-video take, 15 seconds, 720p: the first frame is the human stage, the last frame is the later stage with the back and arms changed. Kling bridged the two in a single unbroken take. One thing to know: the lantern changed shape halfway through, so I cut around it. The exact Kling prompt, time-coded second by second: \"One single continuous shot with no cuts, cinematic fantasy film, 24 fps, realistic live-action look with practical creature make-up. Inside an old wooden cabin at night, a man is seen from behind the whole time, his face is never visible. The camera glides slowly forward at hip height… 0.0-2.0 s: he stands bent forward, breathing heavily, and takes one unsteady step toward the door. 2.0-2.8 s: a sudden wave of pain runs through his back: his body jolts, his back arches, he groans. 2.8-6.0 s: his shirt splits along the back and a ridge of bony bumps rises along his spine, matching the last frame… 8.8-12.0 s: his fingers grow longer with dark claw-like nails, his forearms become veiny and hairy, matching the last frame… 12.0-15.0 s: he reaches the door and stops, bent forward, hands hanging at his sides, breathing heavily, exactly as in the last frame. Natural body weight and gravity, no floating, no morphing blur, no other people, no text, no music.\"",
+    "Step 5: Use Seedance 2.5 for the forest, the inserts and the door. The forest flight, the close-up inserts and the final door came from Seedance 2.5 on OmniRogue, most shots of the film. For an insert, I give it the first frame and describe the action by seconds. The door prompt, shortened: \"One single continuous shot with no cuts, keeping exactly the framing of the first image. Photorealistic live-action horror film insert, 24 fps, close-up of the inside of an old plank cabin door at night: a long horizontal black iron LEVER handle (not a knob) and a furred werewolf claw-hand resting on it. Cold blue moonlight, deep claw scratches in the wood. Locked-off static camera. … 2.0-3.2 s: with great effort the hand presses the lever slowly all the way down, a hard metal click. 3.2-5.0 s: the door swings a few centimetres inward and stays ajar, a thin line of cold blue night light appears in the gap, faint fog drifts in… No morphing, no dissolve, no other people, no text, no music.\"",
+    "Step 6: Sound and edit. Sound effects and music came from ElevenLabs. The edit was done by hand with one rule: never cut during an action or at a sound peak, and fade the sound for a split second at every cut."
+   ],
+   "was_es_ist": "THE CHAIN is a short AI werewolf film with no camera and no actors. It was made from reference sheets, photoreal starting frames, one long transformation shot and many short generated clips, then cut and scored by hand.",
+   "kann": [
+    "Reference sheets keep a face and a costume the same across many shots. Make them before you generate any video.",
+    "Split a transformation into fixed stages and give every shot the sheet for its stage.",
+    "Starting frames decide how real a clip looks. Ask for a real cinema or documentary look, with muted colours and natural light.",
+    "Never cut in the middle of an action or at a sound peak. Cut in the quiet moments."
+   ],
+   "anwendungen": [],
+   "kosten": "",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://higgsfield.ai"
+   },
+   "links": [
+    {
+     "titel": "Higgsfield",
+     "url": "https://higgsfield.ai"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "ChatGPT",
+     "rolle": "Reference sheets and forest stills"
+    },
+    {
+     "name": "Seedream 5.5 on Higgsfield",
+     "rolle": "Photoreal starting frames"
+    },
+    {
+     "name": "Kling 4.0 on Higgsfield",
+     "rolle": "The transformation master shot"
+    },
+    {
+     "name": "Seedance 2.5 on OmniRogue",
+     "rolle": "Forest flight, inserts, the door and the ending (most shots)"
+    },
+    {
+     "name": "ElevenLabs",
+     "rolle": "Sound effects and music"
+    }
+   ]
+  }
+ },
+ {
   "folge": "f020-happywan",
   "wort": "WAN",
   "tool": "Happy WAN on Higgsfield",

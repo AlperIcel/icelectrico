@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higgsfield – what it is and how to start | @icelectrico</title>
+<meta name="description" content="Your free guide to how the AI werewolf film THE CHAIN was made, from reference sheets to the final door.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070B12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070B12; --flaeche: #0E1624; --linie: #1B283B; --text: #EAF0F8; --leise: #8494AB; --mittel: #B9C5D6;
+    --akzent: #5CC8FF; --sans: Inter, system-ui, sans-serif; --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--text); font: 400 17px/1.6 var(--sans);
+    background: radial-gradient(120% 50% at 70% -10%, #0F2240 0%, var(--bg) 55%) fixed, var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 16px 72px; }
+  a { color: var(--akzent); }
+  a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 4px; }
+  .zurueck { display: inline-block; color: var(--leise); text-decoration: none; font-weight: 500; font-size: 15px; margin-bottom: 26px; }
+  .zurueck:hover { color: var(--text); }
+  .chip { display: inline-block; font-size: 13px; font-weight: 600; color: var(--akzent); background: rgba(92, 200, 255, .12);
+    border: 1px solid rgba(92, 200, 255, .3); border-radius: 999px; padding: 3px 11px; }
+  .wort { font-family: var(--serif); color: var(--akzent); font-size: 16px; margin-left: 10px; }
+  h1 { font-size: clamp(36px, 10vw, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; margin: 16px 0 12px; overflow-wrap: anywhere; }
+  .untertitel { font-size: clamp(18px, 4.6vw, 22px); line-height: 1.4; color: var(--mittel); margin: 0 0 24px; max-width: 28em; }
+  .knoepfe { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  .los { display: inline-block; font-weight: 600; color: #04121F; background: var(--akzent); border-radius: 12px; padding: 14px 20px; text-decoration: none; }
+  .los:hover { background: #8DDBFF; }
+  .von { color: var(--leise); font-size: 15px; }
+  .von a { color: var(--text); }
+  .titelbild { margin: 32px 0 8px; border-radius: 18px; overflow: hidden; border: 1px solid var(--linie);
+    box-shadow: 0 24px 70px -20px rgba(31, 107, 255, .45); max-height: 420px; }
+  .titelbild img { display: block; width: 100%; height: auto; }
+  section { margin-top: 52px; }
+  h2 { font-size: 24px; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 16px; }
+  p { margin: 0 0 12px; max-width: 36em; }
+  .kann { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .kann li { display: flex; gap: 12px; align-items: flex-start; }
+  .kann svg { flex: none; width: 22px; height: 22px; margin-top: 2px; color: var(--akzent); }
+  .ideen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 620px) { .ideen { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } .ideen > :first-child { grid-row: span 2; } }
+  .idee { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px; }
+  .idee h3 { font-size: 17px; margin: 0 0 6px; }
+  .idee p { color: var(--mittel); font-size: 16px; margin: 0; }
+  .schritte { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 14px; }
+  .schritte li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+  .schritte li::before { content: counter(s); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid rgba(92, 200, 255, .45); color: var(--akzent); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .schritte li span { padding-top: 4px; }
+  .kosten { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px 20px; color: var(--mittel); }
+  .kosten strong { color: var(--text); }
+  .galerie { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .galerie img { flex: none; width: 72%; max-width: 360px; border-radius: 14px; border: 1px solid var(--linie); scroll-snap-align: start; }
+  .links { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .links a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 1px solid var(--linie); border-radius: 12px;
+    color: var(--text); text-decoration: none; background: var(--flaeche); }
+  .links a:hover { border-color: #2E4260; }
+  .links small { color: var(--leise); overflow-wrap: anywhere; text-align: right; }
+  .quellen { font-size: 14px; color: var(--leise); }
+  .quellen a { color: var(--leise); overflow-wrap: anywhere; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--linie); color: var(--leise); font-size: 14px; }
+  footer a { color: var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <a class="zurueck" href="../../">&larr; All tools</a>
+  <div><span class="chip">Video</span><span class="wort">WOLF</span></div>
+  <h1>Higgsfield</h1>
+  <p class="untertitel">Your free guide to how the AI werewolf film THE CHAIN was made, from reference sheets to the final door.</p>
+  <div class="knoepfe">
+    <a class="los" href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener">Open Higgsfield</a>
+    <span class="von">by <a href="https://higgsfield.ai" target="_blank" rel="noopener">Higgsfield</a></span><span class="von">Partner link: I may earn a commission if you sign up. It costs you nothing extra.</span>
+  </div>
+  <div class="titelbild"><img src="bild1.jpg" alt="Screenshot of Higgsfield"></div>
+  <section><h2>How THE CHAIN was made, step by step</h2><ol class="schritte"><li><span>Step 1: Build reference sheets first. Before any video, I made sheets of the man, his hands, the werewolf, the forest, the cabin and the props in ChatGPT image generation (free). The man&#x27;s sheet prompt starts like this: &quot;Create a photorealistic film costume continuity sheet of the man shown in the two attached reference sheets (face sheet and body sheet). Keep his face, hair, facial hair, skin tone and body proportions EXACTLY as in the references… Top row: five full-body views at identical scale: front, three-quarter front, profile, three-quarter back, full back view… looks like an on-set continuity photo of a live-action film. No text, no labels.&quot; Every later shot gets these sheets as references, so his face stays the same.</span></li><li><span>Step 2: Do the transformation in stages. The hand sheet shows the change in five steps: &quot;Photorealistic practical-effects continuity sheet for a live-action werewolf transformation (prosthetics, not CGI)… One row of five close-ups of his RIGHT hand, identical pose… 1) normal human hand; 2) fingernails darkened and thickened, knuckles swollen… 5) finished werewolf hand-paw: long clawed fingers, thick fur, leathery dark skin.&quot; I also made sheets for the back, the arm and the eye, so every shot knew which stage the body was in. Stage by stage beats one big morph.</span></li><li><span>Step 3: Make photoreal starting frames with Seedream 5.5 on Higgsfield. I fed it the face sheet, the body sheet, the stage sheet and a room picture as references, and asked for single film stills. The look came from one phrase I copied from my forest sheet: &quot;shot like a real nature documentary on a cinema camera, natural light, muted colours&quot;. It made skin, wood and light look real. Hands needed a second edit pass.</span></li><li><span>Step 4: Let Kling 4.0 on Higgsfield do the master shot. One image-to-video take, 15 seconds, 720p: the first frame is the human stage, the last frame is the later stage with the back and arms changed. Kling bridged the two in a single unbroken take. One thing to know: the lantern changed shape halfway through, so I cut around it. The exact Kling prompt, time-coded second by second: &quot;One single continuous shot with no cuts, cinematic fantasy film, 24 fps, realistic live-action look with practical creature make-up. Inside an old wooden cabin at night, a man is seen from behind the whole time, his face is never visible. The camera glides slowly forward at hip height… 0.0-2.0 s: he stands bent forward, breathing heavily, and takes one unsteady step toward the door. 2.0-2.8 s: a sudden wave of pain runs through his back: his body jolts, his back arches, he groans. 2.8-6.0 s: his shirt splits along the back and a ridge of bony bumps rises along his spine, matching the last frame… 8.8-12.0 s: his fingers grow longer with dark claw-like nails, his forearms become veiny and hairy, matching the last frame… 12.0-15.0 s: he reaches the door and stops, bent forward, hands hanging at his sides, breathing heavily, exactly as in the last frame. Natural body weight and gravity, no floating, no morphing blur, no other people, no text, no music.&quot;</span></li><li><span>Step 5: Use Seedance 2.5 for the forest, the inserts and the door. The forest flight, the close-up inserts and the final door came from Seedance 2.5 on OmniRogue, most shots of the film. For an insert, I give it the first frame and describe the action by seconds. The door prompt, shortened: &quot;One single continuous shot with no cuts, keeping exactly the framing of the first image. Photorealistic live-action horror film insert, 24 fps, close-up of the inside of an old plank cabin door at night: a long horizontal black iron LEVER handle (not a knob) and a furred werewolf claw-hand resting on it. Cold blue moonlight, deep claw scratches in the wood. Locked-off static camera. … 2.0-3.2 s: with great effort the hand presses the lever slowly all the way down, a hard metal click. 3.2-5.0 s: the door swings a few centimetres inward and stays ajar, a thin line of cold blue night light appears in the gap, faint fog drifts in… No morphing, no dissolve, no other people, no text, no music.&quot;</span></li><li><span>Step 6: Sound and edit. Sound effects and music came from ElevenLabs. The edit was done by hand with one rule: never cut during an action or at a sound peak, and fade the sound for a split second at every cut.</span></li></ol></section>
+  <section><h2>What it is</h2><p>THE CHAIN is a short AI werewolf film with no camera and no actors. It was made from reference sheets, photoreal starting frames, one long transformation shot and many short generated clips, then cut and scored by hand.</p></section>
+  <section><h2>What it can do</h2><ul class="kann"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reference sheets keep a face and a costume the same across many shots. Make them before you generate any video.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Split a transformation into fixed stages and give every shot the sheet for its stage.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Starting frames decide how real a clip looks. Ask for a real cinema or documentary look, with muted colours and natural light.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Never cut in the middle of an action or at a sound peak. Cut in the quiet moments.</span></li></ul></section>
+  <section><h2>A look inside</h2><div class="galerie"><img src="bild2.jpg" alt="Screenshot of Higgsfield" loading="lazy"><img src="bild3.jpg" alt="Screenshot of Higgsfield" loading="lazy"></div></section>
+  <section><h2>Official links</h2><ul class="links"><li><a href="https://higgsfield.ai" target="_blank" rel="noopener"><span>Higgsfield</span><small>higgsfield.ai</small></a></li></ul></section>
+  <section><h2>How this reel was made</h2><ul class="links"><li><a href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener sponsored"><span>Photoreal starting frames: Seedream 5.5 on Higgsfield</span><small>Partner link</small></a></li><li><a href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener sponsored"><span>The transformation master shot: Kling 4.0 on Higgsfield</span><small>Partner link</small></a></li><li><a href="https://omnirogue.com/ref?affiliate=0a98348596fa" target="_blank" rel="noopener sponsored"><span>Forest flight, inserts, the door and the ending (most shots): Seedance 2.5 on OmniRogue</span><small>Partner link</small></a></li><li><a href="https://try.elevenlabs.io/6zgjetyel189" target="_blank" rel="noopener sponsored"><span>Sound effects and music: ElevenLabs</span><small>Partner link</small></a></li></ul><p class="quellen">Partner links: I may earn a commission if you sign up. It costs you nothing extra.</p></section>
+  <footer><p>Featured in the <a href="https://www.instagram.com/icelectrico/">@icelectrico</a> reel from 8 Dec 2026. Facts come from the official pages listed above.</p></footer>
+</main>
+</body>
+</html>
