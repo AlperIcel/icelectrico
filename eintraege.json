@@ -1,5 +1,64 @@
 [
  {
+  "folge": "h-fashion-orbit",
+  "wort": "ORBIT",
+  "tool": "OmniRogue",
+  "link": "https://omnirogue.com/ref?affiliate=0a98348596fa",
+  "datum": "2026-12-09",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "anwendungen": [],
+   "kosten": "",
+   "anbieter": {
+    "name": "OmniRogue",
+    "url": "https://omnirogue.com"
+   },
+   "links": [
+    {
+     "titel": "OmniRogue",
+     "url": "https://omnirogue.com"
+    }
+   ],
+   "quellen": [],
+   "untertitel": "Your free guide to the stop-motion orbit fashion film: the room spins around you, every frame a new pose.",
+   "start_titel": "The orbit effect, step by step",
+   "start": [
+    "Step 1: One clean start photo. I made a full-body photo of myself in an empty white loft with Gemini image generation (free), using my face reference sheet so it really looks like me. Full body, head to boots, centered, soft daylight.",
+    "Step 2: Let Seedance 2.5 circle around you. Upload the start photo as image 1 and a face sheet as image 2 on OmniRogue (Seedance 2.5, 9:16, 10 s). Prompt, shortened: \"One single continuous shot with no cuts. @Image 1 is the first frame. @Image 2 is ONLY the identity reference of the man… CAMERA: the camera orbits FAST around him in one complete 360-degree circle over the 10 seconds, constant distance, always pointing at him, his full body centered. ACTION: he stays on the same spot but hits a new strong pose every half second with big clear body changes: sharp turn of the shoulders, one leg stepping wide, a quick crouch, flicking the jacket open, hood up, arms spread wide, a slow spin… No other people, no text, no music.\"",
+    "Step 3: Turn the smooth clip into stop-motion. Keep only every 9th frame and hold each one for 3 frames (that is 8 images per second). The bigger the jump between images, the more the room seems to snap around you.",
+    "Step 4: Lock yourself in the middle. In every kept frame, scale and move the image so your head and feet sit at exactly the same height and you stay centered. Then only the room jumps, you stay still. I did this with a small script that cuts out the person to measure the body; in a normal editor you can do it by hand with position and scale keyframes.",
+    "Step 5: Make it longer with a chain. Take the last frame of the clip as the start image of the next one (walk to the window, walk back, final orbit) and always add the face sheet again. Four 10-second clips gave me a 20-second reel.",
+    "Step 6: Add a trending sound in Instagram. The video itself has no music."
+   ],
+   "was_es_ist": "A 20-second AI fashion film: the camera orbits around me while I hit a new pose in every frame, then I walk through the loft, all as stop-motion. Every clip was made with Seedance 2.5 on OmniRogue; the photos came from Gemini.",
+   "kann": [
+    "\"One complete 360-degree circle over the 10 seconds\" plus \"constant distance, always pointing at him\" gives a clean orbit.",
+    "Big pose changes every half second make the stop-motion look alive.",
+    "Keep every 9th frame and hold it 3 frames for strong jumps.",
+    "Chain clips from the last frame, but add the face sheet every time so your face never drifts."
+   ],
+   "gemacht_mit": [
+    {
+     "name": "Gemini",
+     "rolle": "Start photo from my face reference sheet"
+    },
+    {
+     "name": "Seedance 2.5 on OmniRogue",
+     "rolle": "All four video clips (orbits and walks)"
+    },
+    {
+     "name": "Hand edit",
+     "rolle": "Stop-motion timing and centering"
+    }
+   ]
+  }
+ },
+ {
   "folge": "h-werwolf-chain",
   "wort": "CHAIN",
   "tool": "OmniRogue",

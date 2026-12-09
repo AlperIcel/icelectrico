@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniRogue – what it is and how to start | @icelectrico</title>
+<meta name="description" content="Your free guide to the stop-motion orbit fashion film: the room spins around you, every frame a new pose.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070B12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070B12; --flaeche: #0E1624; --linie: #1B283B; --text: #EAF0F8; --leise: #8494AB; --mittel: #B9C5D6;
+    --akzent: #5CC8FF; --sans: Inter, system-ui, sans-serif; --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--text); font: 400 17px/1.6 var(--sans);
+    background: radial-gradient(120% 50% at 70% -10%, #0F2240 0%, var(--bg) 55%) fixed, var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 16px 72px; }
+  a { color: var(--akzent); }
+  a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 4px; }
+  .zurueck { display: inline-block; color: var(--leise); text-decoration: none; font-weight: 500; font-size: 15px; margin-bottom: 26px; }
+  .zurueck:hover { color: var(--text); }
+  .chip { display: inline-block; font-size: 13px; font-weight: 600; color: var(--akzent); background: rgba(92, 200, 255, .12);
+    border: 1px solid rgba(92, 200, 255, .3); border-radius: 999px; padding: 3px 11px; }
+  .wort { font-family: var(--serif); color: var(--akzent); font-size: 16px; margin-left: 10px; }
+  h1 { font-size: clamp(36px, 10vw, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; margin: 16px 0 12px; overflow-wrap: anywhere; }
+  .untertitel { font-size: clamp(18px, 4.6vw, 22px); line-height: 1.4; color: var(--mittel); margin: 0 0 24px; max-width: 28em; }
+  .knoepfe { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  .los { display: inline-block; font-weight: 600; color: #04121F; background: var(--akzent); border-radius: 12px; padding: 14px 20px; text-decoration: none; }
+  .los:hover { background: #8DDBFF; }
+  .von { color: var(--leise); font-size: 15px; }
+  .von a { color: var(--text); }
+  .titelbild { margin: 32px 0 8px; border-radius: 18px; overflow: hidden; border: 1px solid var(--linie);
+    box-shadow: 0 24px 70px -20px rgba(31, 107, 255, .45); max-height: 420px; }
+  .titelbild img { display: block; width: 100%; height: auto; }
+  section { margin-top: 52px; }
+  h2 { font-size: 24px; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 16px; }
+  p { margin: 0 0 12px; max-width: 36em; }
+  .kann { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .kann li { display: flex; gap: 12px; align-items: flex-start; }
+  .kann svg { flex: none; width: 22px; height: 22px; margin-top: 2px; color: var(--akzent); }
+  .ideen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 620px) { .ideen { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } .ideen > :first-child { grid-row: span 2; } }
+  .idee { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px; }
+  .idee h3 { font-size: 17px; margin: 0 0 6px; }
+  .idee p { color: var(--mittel); font-size: 16px; margin: 0; }
+  .schritte { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 14px; }
+  .schritte li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+  .schritte li::before { content: counter(s); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid rgba(92, 200, 255, .45); color: var(--akzent); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .schritte li span { padding-top: 4px; }
+  .kosten { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px 20px; color: var(--mittel); }
+  .kosten strong { color: var(--text); }
+  .galerie { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .galerie img { flex: none; width: 72%; max-width: 360px; border-radius: 14px; border: 1px solid var(--linie); scroll-snap-align: start; }
+  .links { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .links a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 1px solid var(--linie); border-radius: 12px;
+    color: var(--text); text-decoration: none; background: var(--flaeche); }
+  .links a:hover { border-color: #2E4260; }
+  .links small { color: var(--leise); overflow-wrap: anywhere; text-align: right; }
+  .quellen { font-size: 14px; color: var(--leise); }
+  .quellen a { color: var(--leise); overflow-wrap: anywhere; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--linie); color: var(--leise); font-size: 14px; }
+  footer a { color: var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <a class="zurueck" href="../../">&larr; All tools</a>
+  <div><span class="chip">Video</span><span class="wort">ORBIT</span></div>
+  <h1>OmniRogue</h1>
+  <p class="untertitel">Your free guide to the stop-motion orbit fashion film: the room spins around you, every frame a new pose.</p>
+  <div class="knoepfe">
+    <a class="los" href="https://omnirogue.com/ref?affiliate=0a98348596fa" target="_blank" rel="noopener">Open OmniRogue</a>
+    <span class="von">by <a href="https://omnirogue.com" target="_blank" rel="noopener">OmniRogue</a></span><span class="von">Partner link: I may earn a commission if you sign up. It costs you nothing extra.</span>
+  </div>
+  <div class="titelbild"><img src="bild1.jpg" alt="Screenshot of OmniRogue"></div>
+  <section><h2>The orbit effect, step by step</h2><ol class="schritte"><li><span>Step 1: One clean start photo. I made a full-body photo of myself in an empty white loft with Gemini image generation (free), using my face reference sheet so it really looks like me. Full body, head to boots, centered, soft daylight.</span></li><li><span>Step 2: Let Seedance 2.5 circle around you. Upload the start photo as image 1 and a face sheet as image 2 on OmniRogue (Seedance 2.5, 9:16, 10 s). Prompt, shortened: &quot;One single continuous shot with no cuts. @Image 1 is the first frame. @Image 2 is ONLY the identity reference of the man… CAMERA: the camera orbits FAST around him in one complete 360-degree circle over the 10 seconds, constant distance, always pointing at him, his full body centered. ACTION: he stays on the same spot but hits a new strong pose every half second with big clear body changes: sharp turn of the shoulders, one leg stepping wide, a quick crouch, flicking the jacket open, hood up, arms spread wide, a slow spin… No other people, no text, no music.&quot;</span></li><li><span>Step 3: Turn the smooth clip into stop-motion. Keep only every 9th frame and hold each one for 3 frames (that is 8 images per second). The bigger the jump between images, the more the room seems to snap around you.</span></li><li><span>Step 4: Lock yourself in the middle. In every kept frame, scale and move the image so your head and feet sit at exactly the same height and you stay centered. Then only the room jumps, you stay still. I did this with a small script that cuts out the person to measure the body; in a normal editor you can do it by hand with position and scale keyframes.</span></li><li><span>Step 5: Make it longer with a chain. Take the last frame of the clip as the start image of the next one (walk to the window, walk back, final orbit) and always add the face sheet again. Four 10-second clips gave me a 20-second reel.</span></li><li><span>Step 6: Add a trending sound in Instagram. The video itself has no music.</span></li></ol></section>
+  <section><h2>What it is</h2><p>A 20-second AI fashion film: the camera orbits around me while I hit a new pose in every frame, then I walk through the loft, all as stop-motion. Every clip was made with Seedance 2.5 on OmniRogue; the photos came from Gemini.</p></section>
+  <section><h2>What it can do</h2><ul class="kann"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>&quot;One complete 360-degree circle over the 10 seconds&quot; plus &quot;constant distance, always pointing at him&quot; gives a clean orbit.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Big pose changes every half second make the stop-motion look alive.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keep every 9th frame and hold it 3 frames for strong jumps.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Chain clips from the last frame, but add the face sheet every time so your face never drifts.</span></li></ul></section>
+  <section><h2>A look inside</h2><div class="galerie"><img src="bild2.jpg" alt="Screenshot of OmniRogue" loading="lazy"><img src="bild3.jpg" alt="Screenshot of OmniRogue" loading="lazy"></div></section>
+  <section><h2>Official links</h2><ul class="links"><li><a href="https://omnirogue.com" target="_blank" rel="noopener"><span>OmniRogue</span><small>omnirogue.com</small></a></li></ul></section>
+  <section><h2>How this reel was made</h2><ul class="links"><li><a href="https://omnirogue.com/ref?affiliate=0a98348596fa" target="_blank" rel="noopener sponsored"><span>All four video clips (orbits and walks): Seedance 2.5 on OmniRogue</span><small>Partner link</small></a></li></ul><p class="quellen">Partner links: I may earn a commission if you sign up. It costs you nothing extra.</p></section>
+  <footer><p>Featured in the <a href="https://www.instagram.com/icelectrico/">@icelectrico</a> reel from 9 Dec 2026. Facts come from the official pages listed above.</p></footer>
+</main>
+</body>
+</html>
