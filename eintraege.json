@@ -1,5 +1,78 @@
 [
  {
+  "folge": "f024-stresstest",
+  "wort": "BREAK",
+  "tool": "Nano Banana 3 on Higgsfield",
+  "link": "https://higgsfield.ai/ai/image?model=nano-banana-3",
+  "datum": "2026-12-10",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg",
+   "bild4.jpg"
+  ],
+  "seite": {
+   "thema": "Images",
+   "untertitel": "I gave Google's newest image model 6 tests that AI usually fails, one try each. Here are the prompts and my results.",
+   "was_es_ist": "Nano Banana 3 is Google's newest image model (released 8 December 2026). Google says it is very precise. I tested that with six classic failure cases, one try each and no edits: it passed five. The exact hex colors were off by up to 3 shades per channel.",
+   "kann": [
+    "Correct clock times (7:43 on the first try)",
+    "Exact object counts (7 red + 3 blue balloons)",
+    "Readable, correctly spelled text on signs",
+    "Hex colors very close to the code (off by 0-3 per channel)",
+    "Native 1K and 2K, upscale up to 4K and 8K"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Product shots",
+     "text": "Exact brand colors and readable labels on mockups."
+    },
+    {
+     "titel": "Social graphics",
+     "text": "Signs, posters and text that is spelled right."
+    }
+   ],
+   "start_titel": "The 6 test prompts from my reel",
+   "start": [
+    "Open Nano Banana 3 on Higgsfield (button above), choose 2K and 9:16.",
+    "Test 1: “A classic analog wall clock with a white face and black numbers 1-12. The hour hand and the minute hand show exactly 7:43. No second hand. Soft daylight.”",
+    "Test 2: “A single wine glass on a wooden table, filled with red wine all the way up to the very brim, completely full to the rim so it is about to overflow.”",
+    "Test 3: “Exactly 7 red balloons and exactly 3 blue balloons, 10 balloons in total, in front of a plain white wall, all clearly separated so they can be counted.”",
+    "Test 4: “A 2x2 grid of four perfectly flat solid color squares on a white background. Top left #00B4D8, top right #FF5733, bottom left #2ECC71, bottom right #8E44AD.”",
+    "Test 5: “A small shop front at dusk with a large illuminated sign that reads exactly: YOUR TEXT HERE. Every letter spelled correctly.”",
+    "Test 6: “A man writing in a notebook with a pen held in his LEFT hand; his right hand rests flat on the table. View from above.”"
+   ],
+   "kosten": "In my test on 10 Dec 2026, one 2K image cost 0.75 credits on Higgsfield, so all 6 tests cost 4.5 credits. Prices can change.",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://higgsfield.ai"
+   },
+   "links": [
+    {
+     "titel": "Nano Banana 3 on Higgsfield",
+     "url": "https://higgsfield.ai/ai/image?model=nano-banana-3"
+    },
+    {
+     "titel": "Google: Nano Banana 3 announcement",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    }
+   ],
+   "quellen": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ],
+   "gemacht_mit": [
+    {
+     "name": "Higgsfield",
+     "rolle": "Test images (Nano Banana 3)"
+    },
+    {
+     "name": "ElevenLabs",
+     "rolle": "Voice"
+    }
+   ]
+  }
+ },
+ {
   "folge": "f020-video-fiber",
   "wort": "FIBER",
   "tool": "Higgsfield (Marketing Studio Image 2.5 Sunburst)",
