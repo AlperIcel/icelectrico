@@ -1,5 +1,74 @@
 [
  {
+  "folge": "f020-video-fiber",
+  "wort": "FIBER",
+  "tool": "Higgsfield (Marketing Studio Image 2.5 Sunburst)",
+  "link": "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md",
+  "datum": "2026-12-10",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg"
+  ],
+  "seite": {
+   "thema": "Images",
+   "untertitel": "Turn a photo into a styled image with Higgsfield's Marketing Studio Image model.",
+   "was_es_ist": "Marketing Studio Image 2.5 Sunburst is an image model from Higgsfield. It creates and edits images for marketing, either from text or from reference images. You use it through Higgsfield's API. The docs don't say whether it is open source.",
+   "kann": [
+    "Create images from a text prompt (1-5000 characters)",
+    "Edit images using up to 16 reference image URLs",
+    "Choose quality from low up to max",
+    "Choose 1k, 2k or 4k resolution",
+    "Pick aspect ratios such as 1:1, 16:9 or 9:16",
+    "Optional prompt enhancement with Marketing Studio presets"
+   ],
+   "anwendungen": [
+    {
+     "titel": "Stylized portrait",
+     "text": "You could send a public photo URL with a descriptive prompt to get a cinematic portrait of the same person in a new scene."
+    },
+    {
+     "titel": "Vertical story image",
+     "text": "You could set the aspect ratio to 9:16 to get an image that fits a vertical phone screen."
+    },
+    {
+     "titel": "Square product picture",
+     "text": "You could describe a product in a prompt and use the 1:1 ratio to get a square image, like the docs' ceramic vase example."
+    },
+    {
+     "titel": "Wide banner image",
+     "text": "You could choose 16:9 or 21:9 and 4k resolution for a wide, detailed image."
+    }
+   ],
+   "start": [
+    "Open an image model that edits photos (link below).",
+    "Upload your photo.",
+    "Paste this prompt: “Transform this photo into a cinematic portrait of the same man as a network engineer in a dim data center, holding glowing blue fiber-optic cables with streams of light running through his hands: keep his face, dark hair and beard exactly recognizable. Teal and electric-blue lighting, shallow depth of field, no text or logos.”"
+   ],
+   "kosten": "Check the official site for current pricing. You need Higgsfield API credentials.",
+   "anbieter": {
+    "name": "Higgsfield",
+    "url": "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md"
+   },
+   "links": [
+    {
+     "titel": "Sunburst model docs",
+     "url": "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md"
+    },
+    {
+     "titel": "Marketing Studio Image overview",
+     "url": "https://docs.higgsfield.ai/docs/models/marketing-studio-image.md"
+    },
+    {
+     "titel": "Authentication docs",
+     "url": "https://docs.higgsfield.ai/docs/authentication.md"
+    }
+   ],
+   "quellen": [
+    "https://docs.higgsfield.ai/docs/models/marketing-studio-image/sunburst.md"
+   ]
+  }
+ },
+ {
   "folge": "h-fashion-outfit",
   "wort": "OUTFIT",
   "tool": "OmniRogue",
