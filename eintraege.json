@@ -1,5 +1,66 @@
 [
  {
+  "folge": "h-uhr-time",
+  "wort": "TIME",
+  "tool": "OmniRogue",
+  "link": "https://omnirogue.com/ref?affiliate=0a98348596fa",
+  "datum": "2026-12-17",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "Muse Video 2 against Seedance 2.5: the same prompt, the same five pictures.",
+   "start_titel": "Run the same test yourself",
+   "start": [
+    "Step 1: Upload the same five pictures with every single clip, always in the same order: 1 face, 2 body and outfit, 3 watch, 4 car, 5 building. In the prompt you call them @Image1 to @Image5 and say what each one is for.",
+    "Step 2: On OmniRogue pick Seedance 2.5, reference mode, 720p, 9:16, 10 seconds, sound on. Check that the button says the clip is included in your plan before you click.",
+    "Step 3: Paste this prompt. Swap “Alper” for your own name: “References: Alper's face from @Image1. Alper's body and outfit from @Image2 (open black leather biker jacket, black t-shirt, black trousers). Alper's steel wristwatch on his LEFT wrist from @Image3. The car from @Image4. The building from @Image5. The reference sheets themselves never appear on screen. Style: photorealistic live-action blockbuster action film, shot on large-format cinema cameras with practical stunts and real physics, night, heavy rain outside, cold blue city light against warm orange sparks and headlights, natural skin with pores, real motion blur, fine film grain. One continuous shot, no cuts. The camera hovers outside the skyscraper high above the city, looking up at the top-floor glass wall at night in the rain. 0 to 1.5 s, real time and violent: the black car bursts through the glass wall toward the camera, the whole pane explodes outward, shards, dust, steel fragments and water spray everywhere, headlights blazing. 1.5 to 2.5 s: time brakes hard, as if the air became solid. 2.5 to 10 s, extreme slow motion like 2000 frames per second: the car hangs almost motionless in the air, forty floors above the street, nose slightly down, wheels still turning slowly. Thousands of sharp glass shards and round raindrops hang around it and glitter blue and orange. The camera glides in a slow smooth arc around the front of the car past razor-sharp shards close to the lens, toward the driver's side window, where Alper sits calm behind the wheel. The broken facade and the tiny city lights far below stay visible the whole time. The car keeps its exact shape. Sound: a huge glass explosion that slows down into a deep muffled rumble, then airy near silence with tiny glass tinkling. No speech, no music, no on-screen text.”",
+    "Step 4: For the other side I used Muse Video 2 on muse.ai with the same five pictures and the same prompt. The only addition was a short line in front that asks for one 9:16 clip of ten seconds with sound.",
+    "Step 5: Compare the first try of each model, not the best of ten. My result: Muse got to the driver faster and showed the watch. Seedance stayed on the car longer and built the glass burst more slowly."
+   ],
+   "was_es_ist": "A fair side-by-side test of two AI video models with one action shot: a car bursts through a glass wall and time almost stops.",
+   "kann": [
+    "Write the timing in seconds. Both models follow it, but not at the same pace.",
+    "Say “One continuous shot, no cuts” if you want one smooth camera move.",
+    "One test shows one result. Try your own shot before you choose a model."
+   ],
+   "anwendungen": [],
+   "kosten": "",
+   "anbieter": {
+    "name": "OmniRogue",
+    "url": "https://omnirogue.com"
+   },
+   "links": [
+    {
+     "titel": "OmniRogue",
+     "url": "https://omnirogue.com/ref?affiliate=0a98348596fa"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "Seedance 2.5 on OmniRogue",
+     "rolle": "Clip at the bottom"
+    },
+    {
+     "name": "Muse Video 2",
+     "rolle": "Clip at the top"
+    },
+    {
+     "name": "HeyGen",
+     "rolle": "AI avatar"
+    },
+    {
+     "name": "ElevenLabs",
+     "rolle": "Voice"
+    }
+   ]
+  }
+ },
+ {
   "folge": "h-uhr-muse",
   "wort": "MUSE",
   "tool": "Muse Video 2",
