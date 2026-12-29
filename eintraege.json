@@ -1,5 +1,70 @@
 [
  {
+  "folge": "h-inc-dream",
+  "wort": "DREAM",
+  "tool": "OmniRogue",
+  "link": "https://omnirogue.com/ref?affiliate=0a98348596fa",
+  "datum": "2026-12-29",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg",
+   "bild4.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "Five AI dreams, five seconds each: the sheets and the exact Seedance 2.5 prompts.",
+   "start_titel": "Make your own dream clips",
+   "start": [
+    "Step 1: Make one sheet of your face: several angles, plain grey background, soft light, no text. Make a second sheet of your outfit from front, side and back. I made mine in ChatGPT from my own photos.",
+    "Step 2: On OmniRogue pick Seedance 2.5, reference mode, 9:16, 5 seconds, 720p, sound on. Upload the face sheet first and the outfit sheet second, always in that order.",
+    "Step 3: Say what each picture is for. My prompts start with: “@Image 1 is only the identity reference for the man's face, @Image 2 is only his outfit. Never show the reference sheets.”",
+    "Step 4: One dream per clip. One place, one move, one thing that goes wrong. More than that does not fit into 5 seconds.",
+    "Step 5: Check that the button says the clip is included in your plan before you click. On my plan 5-second clips are unlimited.",
+    "Prompt 1 of 5, the bed that drives off: “References: @Image 1 is only the identity reference for the man's face, @Image 2 is only his outfit (navy pyjamas with white piping, barefoot, no glasses). Never show the reference sheets. The man sits upright in a wooden double bed with white sheets that races down the middle of a sunny Paris boulevard like a car. The action is already running in the first frame. Low camera drives backwards right in front of the bed. He grips the headboard with one hand and the blanket with the other, hair and sheets whipping in the wind, eyes wide, shouting in panic. Pigeons scatter, cafe chairs tumble past, parked cars rush by on both sides. The bed leans into a turn and one bed leg throws sparks on the cobblestones. Photorealistic live-action feature film, 35mm, natural skin with pores, real motion blur, real heavy physics, one continuous shot, vertical 9:16. His face stays exactly the same: [describe your own hair, beard and eyebrows in one line]. No text, no logos, no speech, only natural sound effects.”",
+    "Prompt 2 of 5, the spinning hallway: “References: @Image 1 is only the identity reference for the man's face, @Image 2 is only his outfit (navy pyjamas with white piping, barefoot, no glasses). Never show the reference sheets. A long, warmly lit hotel corridor with red carpet slowly rotates like a drum. The man in pyjamas stumbles, runs from the floor up onto the wall and then onto the ceiling lamps, trying to keep his balance, arms out. Room service trolleys, plates and a vase slide and crash past him. The camera is locked in the middle of the corridor, looking straight down its length. He slips and lands on the ceiling, looks up at the camera, shocked. Photorealistic live-action feature film, 35mm, natural skin with pores, real motion blur, real heavy physics, one continuous shot, vertical 9:16. His face stays exactly the same: [describe your own hair, beard and eyebrows in one line]. No text, no logos, no speech, only natural sound effects.”",
+    "Prompt 3 of 5, the door to the sky: “References: @Image 1 is only the identity reference for the man's face, @Image 2 is only his outfit (navy pyjamas with white piping, barefoot, no glasses). Never show the reference sheets. A dark cosy bedroom. The man in pyjamas pulls the bedroom door open and a violent white wind and bright daylight blast in: behind the door there is nothing but open blue sky high above the clouds. He is yanked off his feet and hangs horizontally in the air, holding on to the door handle with both hands, pyjamas flapping, pillows and papers flying past him out into the sky. Camera inside the room, at his height, slowly pushing towards the open door. Photorealistic live-action feature film, 35mm, natural skin with pores, real motion blur, real heavy physics, one continuous shot, vertical 9:16. His face stays exactly the same: [describe your own hair, beard and eyebrows in one line]. No text, no logos, no speech, only natural sound effects.”",
+    "Prompt 4 of 5, the giant alarm clock: “References: @Image 1 is only the identity reference for the man's face, @Image 2 is only his outfit (navy pyjamas with white piping, barefoot, no glasses). Never show the reference sheets. A giant brass alarm clock, as tall as a house, rolls down a narrow Paris street and crushes cafe tables. The man in pyjamas sprints barefoot straight towards the camera, which races backwards in front of him. The clock towers right behind him and gets closer, its two bells ringing, cobblestones jump up from its weight, people in doorways duck. He looks back over his shoulder in terror and runs even faster. Photorealistic live-action feature film, 35mm, natural skin with pores, real motion blur, real heavy physics, one continuous shot, vertical 9:16. His face stays exactly the same: [describe your own hair, beard and eyebrows in one line]. No text, no logos, no speech, only natural sound effects.”",
+    "Prompt 5 of 5, the ocean elevator: “References: @Image 1 is only the identity reference for the man's face, @Image 2 is only his outfit (navy pyjamas with white piping, barefoot, no glasses). Never show the reference sheets. An elevator interior with steel walls. The doors slide open and behind them is a deep blue ocean, a flat vertical wall of water that does not flow in. A huge whale glides slowly past, its eye right in front of the doors. The man in pyjamas stands with his back half to the camera, turns his head to us, stunned, then slowly stretches one finger into the water wall. Ripples spread, blue light dances on his face. Photorealistic live-action feature film, 35mm, natural skin with pores, real motion blur, real heavy physics, one continuous shot, vertical 9:16. His face stays exactly the same: [describe your own hair, beard and eyebrows in one line]. No text, no logos, no speech, only natural sound effects.”",
+    "Step 6: Watch the face and the hands in every clip. If something is off, run the same prompt again. I made the bed twice and used the best seconds of both.",
+    "My other dream film, the one with the blonde, was made with Muse Video 2 and not in Seedance."
+   ],
+   "was_es_ist": "Five short dream scenes with me in pyjamas. Each one is a single 5-second clip made with Seedance 2.5 on OmniRogue.",
+   "kann": [
+    "One face sheet and one outfit sheet keep the person the same in every clip.",
+    "Each clip comes with its own natural sound.",
+    "Short clips make retries cheap: one new take instead of a whole new film."
+   ],
+   "anwendungen": [],
+   "kosten": "On December 29, 2026 OmniRogue offered lifetime access for a one-time $399 and monthly plans from $14.99, with a 14-day money-back guarantee under its refund terms. Check the page for the current price and limits.",
+   "anbieter": {
+    "name": "OmniRogue",
+    "url": "https://omnirogue.com"
+   },
+   "links": [
+    {
+     "titel": "OmniRogue (affiliate link)",
+     "url": "https://omnirogue.com/ref?affiliate=0a98348596fa"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "Seedance 2.5 on OmniRogue",
+     "rolle": "All dream clips"
+    },
+    {
+     "name": "ChatGPT",
+     "rolle": "Reference sheets"
+    },
+    {
+     "name": "HeyGen",
+     "rolle": "My talking clone and voice"
+    }
+   ]
+  }
+ },
+ {
   "folge": "h-inc-blonde",
   "wort": "BLONDE",
   "tool": "Higgsfield",
@@ -43,66 +108,6 @@
     {
      "titel": "Higgsfield (affiliate link)",
      "url": "https://higgsfield.ai?fpr=alper-cda161"
-    }
-   ],
-   "quellen": [],
-   "gemacht_mit": [
-    {
-     "name": "Muse Video 2",
-     "rolle": "All clips of the film"
-    },
-    {
-     "name": "ChatGPT",
-     "rolle": "Reference sheets and cover"
-    }
-   ]
-  }
- },
- {
-  "folge": "h-inc-dream",
-  "wort": "DREAM",
-  "tool": "OmniRogue",
-  "link": "https://omnirogue.com/ref?affiliate=0a98348596fa",
-  "datum": "2026-12-29",
-  "bilder": [
-   "bild1.jpg",
-   "bild2.jpg",
-   "bild3.jpg",
-   "bild4.jpg"
-  ],
-  "seite": {
-   "thema": "Video",
-   "untertitel": "My AI dream comedy: the sheets, the three prompts and how to try them in Seedance 2.5.",
-   "start_titel": "The dream film, step by step",
-   "start": [
-    "Step 1: Build reference sheets before any video. One picture each: your face from several angles, your costumes, every other character, and every place. I made mine in ChatGPT from my own photos. The other characters are invented.",
-    "Sheet prompt, character: “Create a photorealistic CHARACTER REFERENCE SHEET of a fictional woman, not resembling any real or famous person. Landscape 3:2, plain light grey studio background, soft neutral light, real photography, real skin with pores. No text, no labels, no logos. She is about 36, strong elegant features, straight dark brown shoulder-length hair with a middle part tucked behind one ear, dark brown eyes, defined brows, natural make-up. She wears a long tailored crimson red wool coat with wide lapels and a belt, a black turtleneck, black trousers and black ankle boots. Top row, large heads: front neutral stern look, three-quarter shouting furiously, profile, and a cold raised-eyebrow stare. Bottom row, full body: front, three-quarter walking, back, and standing with arms crossed. Identical face, hair and coat in every view.”",
-    "Sheet prompt, place: “Create a photorealistic LOCATION REFERENCE SHEET as a clean 2x2 grid of four film stills of the same place, landscape 3:2, thin white gaps, no text, no labels, no logos, no readable signs. Use image 1 only as a guide for place, light and colour; redesign it as fresh high-quality photography. Look: 35mm cinema film, warm late-afternoon sunlight, deep clear blue sky, cream-coloured Haussmann limestone facades with wrought-iron balconies and grey zinc roofs, strong shadows, rich natural colour. Panel 1: a busy Paris boulevard crossing at eye level, a corner cafe with a dark red awning and terrace tables, pedestrians on a zebra crossing, parked cars, the street running away into the distance. Panel 2: the same crossing, but the far end of the boulevard is folding upwards like a sheet of paper, the road with its cars, trees and houses rises into the sky at a steep angle and bends over the city. Panel 3: view along a Haussmann facade that has become the FLOOR: the camera stands on the wall, windows, shutters and iron balconies lie flat like a street under our feet and run to the horizon, the real street with trees and cars stands vertically like a wall on the left side, blue sky on the right. Panel 4: a flat Paris rooftop with a metal ladder rail and low parapet, high above an endless sea of zinc roofs, deep blue sky. No main characters in any panel.”",
-    "Step 2: Upload the sheets with every video, always in the same order. In the prompt you call them @Image1, @Image2 and so on, and say what each one is for.",
-    "Step 3: I made the film with Muse Video 2 on muse.ai. To try the recipe on OmniRogue, pick Seedance 2.5, reference mode, 9:16, sound on. Work scene by scene with short clips instead of one long one, and copy only the shots you need from the prompts below. Check that the button says the clip is included in your plan before you click.",
-    "Prompt 1 of 3, Paris folds up (30 seconds, six sheets: face, costumes, Mia, bride, Paris, bedroom). Swap “Alper” for your own name: “References: Alper from @Image1 (face) and @Image2 (costumes: navy three-piece suit with thin round glasses in the dream, navy pyjamas without glasses in the bedroom). Mia from @Image3 (crimson red wool coat, black turtleneck). The Bride from @Image4 (blonde, huge white wedding dress). The dream city in shots 1 to 11 is the place in @Image5. The bedroom in shots 12 to 14 is the place in @Image6. The reference sheets themselves never appear on screen. Style: photorealistic live-action feature film, a big-budget mind-bending dream thriller played as a deadpan couple comedy. 35mm film, anamorphic lens, fine grain, natural skin with pores, real motion blur, warm late-afternoon sun and deep blue sky in the dream, one dim warm lamp in the bedroom. Real heavy physics: cars, cafe chairs, cobblestones and pigeons slide and tumble with true weight. Alper's face stays exactly the same in every shot: dark moustache, short stubble beard, thick eyebrows, wavy dark hair with short sides. A 30-second edited scene, vertical 9:16, hard cuts, 14 shots: Shot 1 (0-2.5 s): wide, locked camera, busy Paris crossing with a red-awning cafe. The far end of the boulevard folds up into the sky like paper with a deep groan. Parked cars break loose and tumble down the rising street, pedestrians scream and run. Shot 2 (2.5-5 s): gravity has turned. A Haussmann facade is now the ground, windows and balconies lie flat underfoot, the street stands upright like a wall at the left. Alper in the navy suit sprints along the facade straight towards the camera, which races backwards in front of him. Far behind him Mia in the red coat marches after him. He looks back in panic and shouts: \"Baby! It's just a dream!\" Shot 3 (5-6.5 s): Mia strides fast towards the camera over the windows, furious, coat flying, jaw set, completely unimpressed by the collapsing city. Shot 4 (6.5-8 s): wide, the whole boulevard now hangs vertically over the crossing, a car and cafe chairs fall through the air. Shot 5 (8-10 s): close-up of Mia against the blue sky, pigeons and debris floating behind her. She points off screen and yells: \"Who is the blonde?!\" Shot 6 (10-11 s): sunny slow-motion extreme close-up of only the Bride's face and loose golden hair blowing in the wind, smiling sweetly into the camera, her dress not visible yet. Shot 7 (11-13.5 s): close-up of Alper, glasses crooked, both hands raised, desperate, broken glass floating behind him: \"I don't know! My brain made her up!\" Shot 8 (13.5-15.5 s): extreme close-up of Mia, dangerously quiet, then loud: \"Then why is she in a wedding dress?!\" Shot 9 (15.5-17 s): wide, dead silence. The Bride stands on the sideways facade in the enormous white wedding dress, long veil blowing, bouquet in one hand, waving cheerfully with the other. Shot 10 (17-18.5 s): close-up of Alper, frozen, his eyes slide from the Bride to Mia. He whispers: \"Oh, shit.\" He turns and bolts. Shot 11 (18.5-23.5 s): from behind, Alper sprints across a flat rooftop high above endless Paris roofs and leaps off the edge. The camera flies over the edge with him and looks down on him from above as he falls backwards, arms spread, screaming, the street crossing far below rushing closer. Shot 12 (23.5-26 s): smash cut to silence. Top view of the dark bedroom, Alper in navy pyjamas jolts awake on the bed, gasping. He wipes his face, relieved, and sighs: \"Oh, thank God.\" Shot 13 (26-29 s): from the pillow over his shoulder: Mia stands at the foot of the bed in the same red coat, arms crossed, lit by the lamp, perfectly still, staring at him. Calm and icy she says: \"So... who is she?\" Shot 14 (29-30 s): close-up of Alper on the pillow, eyes wide open, caught. He swallows. Sound: huge low orchestral brass hits and rumbling concrete in the city, wind, crashing metal, pigeons; all sound stops dead in shot 9; rushing wind and his scream in the fall, cut off abruptly by the quiet bedroom with only breathing and a ticking clock. Every spoken line is heard exactly once, in natural English, with exact lip sync. No on-screen text, no subtitles, no logos.”",
-    "Prompt 2 of 3, window, plane and real bed (30 seconds, six sheets: face, costumes, Mia in the coat, morning looks, bedroom, new places): “References: Alper's face from @Image1, his navy pyjamas from @Image2. Mia in her crimson red coat from @Image3. Mia in a white T-shirt, Alper in a grey T-shirt, and Alper in pyjamas with grey neck pillow from @Image4. Dark lamp-lit bedroom from @Image5. Window with the upside-down city, airliner cabin and bright morning bedroom from @Image6. The sheets never appear on screen. Style: photorealistic live-action feature film, mind-bending dream thriller played as deadpan couple comedy, 35mm anamorphic, fine grain, natural skin with pores, real motion blur, real physics. Alper's face is identical in every shot: dark moustache, short stubble beard, thick eyebrows, wavy dark hair, short sides. No glasses. 30-second edited scene, vertical 9:16, hard cuts, 12 shots: Shot 1 (0-2 s): dark bedroom, close-up of Alper in navy pyjamas on the pillow, caught, silent. His eyes slide from off-screen Mia to the window. Shot 2 (2-4.5 s): over his shoulder, the camera pans to the open window: the glittering night city hangs upside down from the sky. He realises he is still dreaming. Shot 3 (4.5-8 s): wide shot of the room. Alper jumps out of bed, sprints barefoot and dives head first through the open window into the upside-down city. Mia in the red coat stands by the lamp, arms crossed, does not move, only follows him with her eyes, bored. Shot 4 (8-10 s): close-up from above, Alper falls through the night, hair whipping, screaming, city lights streaking past. Shot 5 (10-14 s): smash cut to quiet daylight: Alper jolts awake in an airplane window seat in his pyjamas with the grey neck pillow, gasps, relaxes. The camera pans right: Mia in the red coat sits right next to him, chin on her fist, staring. Only Mia speaks, dry and icy: \"I'm waiting.\" Shot 6 (14-17 s): close-up of Alper, panicking, mouth shut. He pinches both his cheeks, slaps his own face, squeezes his eyes shut, desperate to wake up. Mia's red shoulder at the edge of frame. Shot 7 (17-19 s): bright morning bedroom, top view close-up: Alper in a grey T-shirt snaps his eyes open on a white pillow, breathing hard. Shot 8 (19-21.5 s): top view of the whole bed: he checks his hands and the blanket, turns his head and sees Mia in a white T-shirt sleeping peacefully beside him. Shot 9 (21.5-24.5 s): close-up of Alper dropping back on the pillow, laughing with huge relief, almost crying: \"Such a nightmare!\" Shot 10 (24.5-26.5 s): close-up of Mia on her pillow, eyes closed, sleepy and tender. Only Mia speaks: \"Poor baby...\" Shot 11 (26.5-28.5 s): same close-up of Mia, one beat of silence, her eyes open, ice cold, looking straight at him. Only Mia speaks: \"Was Anya there?\" Shot 12 (28.5-30 s): close-up of Alper, mouth closed, his smile freezes, eyes wide. Sound: low tense drone and ticking clock, deep brass hit on the upside-down city, rushing wind and scream in the fall cut off by soft airplane hum, then birdsong and silence in the morning. Exactly four spoken lines, each heard once, natural American English, exact lip sync. No other words, no on-screen text, no subtitles, no logos.”",
-    "Prompt 3 of 3, the punchline (12 seconds, four pictures: face, morning looks, and one still each of Mia and me from the second clip): “References: Alper's face from @Image1. Mia in a white T-shirt and Alper in a grey T-shirt from @Image2. Exact framing, light and bed of shot 1 from @Image3. Exact framing and light of shot 2 from @Image4. Style: photorealistic live-action feature film, deadpan couple comedy, 35mm, soft morning daylight, natural skin with pores, fine grain. 12-second scene, vertical 9:16, two shots, one hard cut. Shot 1 (0-8.5 s), one unbroken close-up of Mia alone in frame, lying on her white pillow, very slow push-in: her eyes are closed, half asleep. Her lips move clearly as she murmurs, sleepy and tender: \"Poor baby...\" (1-2.5 s). Her lips close, she smiles softly, silence. At 4.5 s the smile vanishes and her eyes snap open, wide awake, ice cold, staring straight at him just beside the camera. A long beat of silence. Then her lips move clearly as she asks, quiet, slow and dangerous: \"Was Anya there?\" (6.5-8 s). Shot 2 (8.5-12 s), close-up of Alper alone in frame on his white pillow, completely silent, lips pressed firmly together the whole time: his relieved smile slowly dies, his eyes grow wide, he swallows hard and stares, caught. Sound: quiet bedroom, soft birdsong, bed linen rustle; in shot 2 only silence and one audible gulp. Mia is the only person who speaks in this video. Exactly two spoken lines, both by her female voice, both on camera in shot 1, exact lip sync, natural American English. Shot 2 has no speech. No music, no on-screen text, no logos.”",
-    "Step 4: Check who is talking. In both long clips the model gave me lines that belonged to Mia. I cut one out and made the last scene again with only one person in the frame. That fixed it.",
-    "Step 5: Keep the prompt under 4,000 characters, write the seconds for every shot, and write each spoken line exactly once.",
-    "I have not remade this film in Seedance. In an earlier test I gave both models the same prompt and the same pictures, and both followed the scene."
-   ],
-   "was_es_ist": "A one-minute AI comedy about a dream inside a dream. The story follows a demo clip for Muse Video 2 from Higgsfield. I rebuilt it with my own characters and changed parts of it.",
-   "kann": [
-    "Up to 14 shots with hard cuts, dialogue and sound fit into one 30-second clip.",
-    "Sheets keep the face, the coat and the place the same in every shot.",
-    "If two people talk, give each spoken line its own shot with only the speaker in the frame."
-   ],
-   "anwendungen": [],
-   "kosten": "On December 29, 2026 OmniRogue offered lifetime access for a one-time $399 and monthly plans from $14.99, with a 14-day money-back guarantee under its refund terms. Check the page for the current price and limits.",
-   "anbieter": {
-    "name": "OmniRogue",
-    "url": "https://omnirogue.com"
-   },
-   "links": [
-    {
-     "titel": "OmniRogue (affiliate link)",
-     "url": "https://omnirogue.com/ref?affiliate=0a98348596fa"
     }
    ],
    "quellen": [],
