@@ -1,5 +1,69 @@
 [
  {
+  "folge": "h-santa-local",
+  "wort": "LOCAL",
+  "tool": "OmniRogue",
+  "link": "https://omnirogue.com/ref?affiliate=0a98348596fa",
+  "datum": "2026-12-29",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg",
+   "bild4.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "An ad for a café that doesn't exist: three pictures and three exact Seedance 2.5 prompts.",
+   "start_titel": "Your first ad for a local shop",
+   "start": [
+    "Step 1: You need three pictures: the front, the counter and the product. For a real shop, take real photos and ask the owner first. My café is invented, so I made the pictures in ChatGPT, all in the same chat so they match.",
+    "Picture 1, the front: “Photorealistic vertical 9:16 photograph of an invented small neighbourhood cafe (it does not exist): narrow storefront with a deep sage-green painted wooden facade, one large window with warm light inside, a glass front door with a brass handle, a small bench, a striped cream awning, thin snow on the cobblestones, soft cold winter afternoon light contrasting with the warm interior. No signs with letters, no readable text anywhere, no logos, no brands, no people. Shot at eye level, 35mm lens, natural detail.”",
+    "Picture 2, the counter: “Same invented cafe, now inside: photorealistic vertical 9:16 photograph of its counter: warm oak counter, a chrome espresso machine, a few pastries under a glass dome, sage-green wall tiles matching the facade, soft window light and warm pendant lamps, shallow depth of field. No people, no readable text, no logos, no brands.”",
+    "Picture 3, the cup: “Same invented cafe: photorealistic vertical 9:16 close-up of its cup: a handmade deep sage-green ceramic cup with a cream rim on a matching saucer, filled with cappuccino with simple leaf latte art, standing on the warm oak counter, soft warm light, shallow depth of field. No text, no logos, no people.”",
+    "Step 2: On OmniRogue pick Seedance 2.5, reference mode, 9:16, 5 seconds, 720p, sound on. Upload the pictures in the order each prompt names them.",
+    "Clip 1, the door opens (upload: front): “@Image 1 is the exact front of an invented small cafe. Photorealistic vertical 9:16 shot, one continuous take, winter afternoon with soft falling snow. The camera moves slowly toward the glass front door. The sage-green wooden door with the brass handle swings open inward by itself, warm golden light spills out over the snowy step, the camera glides a little closer to the warm interior. Keep the facade, awning, window, bench and door exactly as in @Image 1. No people, no text, no logos. Sound: soft winter wind, a small brass door bell, the door creaking open, quiet cozy cafe ambience. No music, no speech.”",
+    "Clip 2, espresso pours (upload: counter, then cup): “@Image 1 is the counter of an invented small cafe, @Image 2 is its cup. Photorealistic vertical 9:16 extreme close-up, one continuous take, static camera with a very slow push-in. On the chrome espresso machine from @Image 1 two thin golden-brown streams of espresso pour from the portafilter into the empty sage-green cup from @Image 2, rich crema rising, soft steam, warm pendant light, shallow depth of field, sage-green tiles blurred behind. The cup keeps exactly the same shape and color. No people, no hands, no text, no logos. Sound: the hum of the espresso machine, coffee pouring into ceramic, quiet cafe ambience. No music, no speech.”",
+    "Clip 3, across the counter (upload: cup, then counter): “@Image 1 is the cup of an invented small cafe, @Image 2 is its counter. Photorealistic vertical 9:16 shot, one continuous take, low camera at counter height at the customer side. The sage-green cup on its saucer with cappuccino and leaf latte art from @Image 1 glides smoothly along the warm oak counter from @Image 2 straight toward the camera and comes to a gentle stop close to the lens, gentle steam, the latte art stays intact, shallow depth of field. The cup keeps exactly the same shape and color. No people, no hands, no text, no logos. Sound: the saucer sliding on wood, a soft ceramic clink as it stops, quiet cafe ambience. No music, no speech.”",
+    "Step 3: One place and one move per clip. Check that the button says the clip is included in your plan before you click. On my plan 5-second clips are.",
+    "Step 4: Cut the three clips together and put the shop's name, address and opening hours in as real text. Don't let the AI write them.",
+    "Step 5: Before you publish, compare the clips with the real shop. Nothing in the ad should show something the shop doesn't have. Label it as AI."
+   ],
+   "was_es_ist": "Three five-second clips for an invented café, made with Seedance 2.5 on OmniRogue. The same steps work with photos of a real shop.",
+   "kann": [
+    "One picture of the front, the counter and the cup keeps the place the same in every clip.",
+    "Each clip comes with its own natural sound.",
+    "Short clips make retries cheap: one new take instead of a whole new ad."
+   ],
+   "anwendungen": [],
+   "kosten": "On December 29, 2026 OmniRogue offered lifetime access for a one-time $399 and monthly plans from $14.99, with a 14-day money-back guarantee under its refund terms. Check the page for the current price and limits.",
+   "anbieter": {
+    "name": "OmniRogue",
+    "url": "https://omnirogue.com"
+   },
+   "links": [
+    {
+     "titel": "OmniRogue (affiliate link)",
+     "url": "https://omnirogue.com/ref?affiliate=0a98348596fa"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "Seedance 2.5 on OmniRogue",
+     "rolle": "All three clips"
+    },
+    {
+     "name": "ChatGPT",
+     "rolle": "Reference pictures"
+    },
+    {
+     "name": "HeyGen",
+     "rolle": "My talking clone and voice"
+    }
+   ]
+  }
+ },
+ {
   "folge": "h-inc-dream",
   "wort": "DREAM",
   "tool": "OmniRogue",
