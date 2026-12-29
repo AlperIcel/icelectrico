@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higgsfield – what it is and how to start | @icelectrico</title>
+<meta name="description" content="How I fixed my AI Christmas film: five pictures, nine shots and the full prompt.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070B12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070B12; --flaeche: #0E1624; --linie: #1B283B; --text: #EAF0F8; --leise: #8494AB; --mittel: #B9C5D6;
+    --akzent: #5CC8FF; --sans: Inter, system-ui, sans-serif; --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--text); font: 400 17px/1.6 var(--sans);
+    background: radial-gradient(120% 50% at 70% -10%, #0F2240 0%, var(--bg) 55%) fixed, var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 16px 72px; }
+  a { color: var(--akzent); }
+  a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 4px; }
+  .zurueck { display: inline-block; color: var(--leise); text-decoration: none; font-weight: 500; font-size: 15px; margin-bottom: 26px; }
+  .zurueck:hover { color: var(--text); }
+  .chip { display: inline-block; font-size: 13px; font-weight: 600; color: var(--akzent); background: rgba(92, 200, 255, .12);
+    border: 1px solid rgba(92, 200, 255, .3); border-radius: 999px; padding: 3px 11px; }
+  .wort { font-family: var(--serif); color: var(--akzent); font-size: 16px; margin-left: 10px; }
+  h1 { font-size: clamp(36px, 10vw, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; margin: 16px 0 12px; overflow-wrap: anywhere; }
+  .untertitel { font-size: clamp(18px, 4.6vw, 22px); line-height: 1.4; color: var(--mittel); margin: 0 0 24px; max-width: 28em; }
+  .knoepfe { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  .los { display: inline-block; font-weight: 600; color: #04121F; background: var(--akzent); border-radius: 12px; padding: 14px 20px; text-decoration: none; }
+  .los:hover { background: #8DDBFF; }
+  .von { color: var(--leise); font-size: 15px; }
+  .von a { color: var(--text); }
+  .titelbild { margin: 32px 0 8px; border-radius: 18px; overflow: hidden; border: 1px solid var(--linie);
+    box-shadow: 0 24px 70px -20px rgba(31, 107, 255, .45); max-height: 420px; }
+  .titelbild img { display: block; width: 100%; height: auto; }
+  section { margin-top: 52px; }
+  h2 { font-size: 24px; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 16px; }
+  p { margin: 0 0 12px; max-width: 36em; }
+  .kann { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .kann li { display: flex; gap: 12px; align-items: flex-start; }
+  .kann svg { flex: none; width: 22px; height: 22px; margin-top: 2px; color: var(--akzent); }
+  .ideen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 620px) { .ideen { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } .ideen > :first-child { grid-row: span 2; } }
+  .idee { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px; }
+  .idee h3 { font-size: 17px; margin: 0 0 6px; }
+  .idee p { color: var(--mittel); font-size: 16px; margin: 0; }
+  .schritte { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 14px; }
+  .schritte li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+  .schritte li::before { content: counter(s); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid rgba(92, 200, 255, .45); color: var(--akzent); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .schritte li span { padding-top: 4px; }
+  .kosten { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px 20px; color: var(--mittel); }
+  .kosten strong { color: var(--text); }
+  .galerie { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .galerie img { flex: none; width: 72%; max-width: 360px; border-radius: 14px; border: 1px solid var(--linie); scroll-snap-align: start; }
+  .links { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .links a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 1px solid var(--linie); border-radius: 12px;
+    color: var(--text); text-decoration: none; background: var(--flaeche); }
+  .links a:hover { border-color: #2E4260; }
+  .links small { color: var(--leise); overflow-wrap: anywhere; text-align: right; }
+  .quellen { font-size: 14px; color: var(--leise); }
+  .quellen a { color: var(--leise); overflow-wrap: anywhere; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--linie); color: var(--leise); font-size: 14px; }
+  footer a { color: var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <a class="zurueck" href="../../">&larr; All tools</a>
+  <div><span class="chip">Video</span><span class="wort">SHOTS</span></div>
+  <h1>Higgsfield</h1>
+  <p class="untertitel">How I fixed my AI Christmas film: five pictures, nine shots and the full prompt.</p>
+  <div class="knoepfe">
+    <a class="los" href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener">Open Higgsfield</a>
+    <span class="von">by <a href="https://higgsfield.ai" target="_blank" rel="noopener">Higgsfield</a></span><span class="von">Partner link: I may earn a commission if you sign up. It costs you nothing extra.</span>
+  </div>
+  <div class="titelbild"><img src="bild1.jpg" alt="Screenshot of Higgsfield"></div>
+  <section><h2>The Christmas film, step by step</h2><ol class="schritte"><li><span>Step 1: Make one picture for each thing that has to stay the same: the character, the sleigh and reindeer, the order of the team, the outside and the inside. I made mine in ChatGPT.</span></li><li><span>Picture 1, Santa: “Photorealistic character reference sheet of Santa Claus for a live-action Christmas film, landscape 16:9. Plain light grey studio background, soft even studio light. Five panels side by side: (1) full body front, standing, (2) full body three-quarter view, (3) head and shoulders close-up front, (4) head profile from the left, (5) close-up of his right hand in a glove. He is a warm, kind man around 65 with rosy cheeks, bright blue-grey eyes with deep smile lines, a long full natural white beard reaching down to his chest with real individual hair texture, a soft white moustache and bushy white eyebrows. Classic deep crimson red velvet suit with thick natural cream-white fur trim at the cuffs, hem and front, matching red velvet hat with white fur brim and white pom-pom, wide black leather belt with a large antique brass buckle, black leather knee-high boots with real creases, fine black leather gloves with visible stitching. Real skin pores, real fabric and fur texture, looks like a real person photographed by a film unit photographer, not a costume-shop look, not cartoon, not CGI. Exactly the same person and outfit in every panel. No text, no labels.”</span></li><li><span>Picture 2, sleigh and reindeer: “Create an image: photorealistic design reference sheet for a live-action Christmas film, landscape 16:9, plain light grey studio background, soft even studio light. Left half: Santa&#x27;s classic wooden sleigh, side view, empty: deep red lacquered wood with fine hand-painted gold ornaments, a big curved front scroll, polished brass-capped runners, a curved polished dark wooden grab rail along the side at hip height, a seat with dark green velvet upholstery and a folded tartan blanket, a large brown leather sack in the back. Right half, top: a team of eight real reindeer standing in pairs, side view, harnessed in red leather harness with rows of polished brass bells. Right half, bottom: extreme close-up of the head of the lead reindeer: thick dense grey-brown and cream winter fur with real individual hairs, moist dark nostrils, a little frost on the whiskers, a big dark eye with long lashes, large antlers covered in fine velvet, red leather bridle with one brass bell. Real animals, photographed like a wildlife photographer would, not toys, not cartoon, not CGI, no glowing red nose. No text, no labels.”</span></li><li><span>Picture 3, the one that fixed the reindeer. Upload picture 2 with it: “Create an image: using exactly the sleigh and reindeer from this design sheet, create one photorealistic photo of the complete team harnessed and ready, landscape 16:9, plain light grey studio background, soft studio light, seen in a three-quarter view from the front left so the order is perfectly clear. In FRONT: eight real reindeer standing on the ground in four pairs, one pair behind the other, all facing forward in the same direction. BEHIND the last pair: the red and gold wooden sleigh, facing the same direction. The reindeer and the sleigh are connected by two long red leather traces with brass fittings that run from the harness of every pair straight back to the front of the sleigh. No reindeer stands beside or behind the sleigh. The sleigh seat is empty. Real animals and a real wooden sleigh, not toys, not CGI. No text, no labels.”</span></li><li><span>Picture 4, the outside, part one. I uploaded two real photos of the café. Swap the building details for your own place: “Create an image: use these two real photos of the café as the exact reference for the building (photo 1 is the straight front view). Create a photorealistic vertical 9:16 photograph of exactly this building and its entrance, seen from the cobblestone lane right in front of it, on Christmas night. Keep the same cream facade, the same windows, the same entrance door with its two stone steps, the same old black street lantern and the same &quot;Central&quot; signs. It is winter night and snowing softly; a thin fresh layer of snow lies on the cobblestones, the window sills and the lantern. The terrace is cleared for winter: no tables, no chairs, the big umbrellas are closed and folded. Christmas decoration: a fir wreath with a red bow on the entrance door, fir garlands with warm-white fairy lights along the ground-floor windows, warm golden light glowing from inside. The lane is completely empty: no people, no cars. Deep blue night sky above the rooftops with falling snow. Looks like a real photograph taken with a 35 mm lens, not CGI. No added text.”</span></li><li><span>Picture 4, part two. Upload the result of part one and add the bell: “Create an image: edit this photo and keep absolutely everything as it is (same building, same perspective, same format, same light, same snow, empty lane). Add only one thing: right beside the entrance door, on the right side of the door frame at about head height, a shiny golden brass Christmas bell about 25 cm tall hangs from a small black wrought-iron bracket, decorated with a red velvet bow and a small sprig of fir and holly, with a short red braided pull cord hanging from its clapper. It catches the warm light from the door and the street lantern. Photorealistic, not CGI. No text.”</span></li><li><span>Picture 5, the corner inside, made from one real photo: “Edit this photo of a real café corner into a photorealistic Christmas-evening version, vertical 9:16. Keep the room exactly as it is: the exposed brick walls, the tall black window, the L-shaped cognac leather corner bench, the dark round table, the wooden chairs, the cluster of glowing rattan lanterns under the ceiling and the shelf with plants on the left, all in the same place and the same perspective. Only add Christmas decoration: a real fir tree about 2 m tall in the corner right beside the bench, decorated with warm white lights, red and gold glass baubles and small straw stars; a natural fir garland with tiny warm lights along the top of the bench back and around the window; a few red and cream knitted cushions on the bench; three red candles burning in small glass lanterns on the round table; fresh snow on the outside window sill and dark blue night outside the window with soft falling snow. The café is closed and completely empty, no people. Warm cozy light around 2700 K from the lanterns, candles and fairy lights, deep soft shadows, real depth of field, looks like a real photograph by an interior photographer, not CGI. No text.”</span></li><li><span>Step 2: On Higgsfield pick Happy Wan, 45 seconds, 1080p, 9:16, sound on. Add the five pictures as image references in this order. Don&#x27;t set a start image.</span></li><li><span>Step 3: Paste the full prompt. Swap the café details and the spoken line for your own: “A 45-second photorealistic live-action Christmas short film in vertical 9:16, edited like a high-end cinema commercial: NINE separate shots joined by clean HARD CUTS. Every cut is instant: no fade, no morph, no camera move from one shot into the next. Each shot is one simple, steady camera setup, static unless a slow move is written. 35 mm film look, Christmas night, real physics and real weight, razor-sharp natural detail, shallow depth of field in the close-ups. Santa always moves slowly and naturally; he never turns around quickly, and the camera never circles around him.
+
+Reference image 1 is ONLY the identity sheet of SANTA CLAUS: use it for his exact face, eyes, long white beard, red velvet suit with white fur trim, red hat, black belt with brass buckle, black leather boots and black leather gloves. Reference image 2 is ONLY the design sheet of his sleigh and his reindeer (look, fur, harness, bells). Reference image 3 shows how the team is harnessed: eight reindeer in four pairs IN FRONT, the sleigh BEHIND the last pair, connected by long red leather traces. This order never changes: the reindeer always run in front of the sleigh and pull it; no reindeer is ever beside, under, above or behind the sleigh. Reference image 4 is the real front of the café at night with the golden Christmas bell beside the entrance door. Reference image 5 is the decorated corner inside the café with the Christmas tree, the round table and the cognac leather corner bench. Never show a sheet, a panel grid or a studio background. The café is closed and empty: nobody else ever appears, only Santa and his reindeer.
+
+SHOT 1 (0.0-6.0 s) wide, static camera low on the snowy cobblestones in the middle of the lane, looking along the lane, the café facade from image 4 on the LEFT side of the frame. Snow falls softly. Far away above the rooftops the team appears and flies straight toward the camera, descending in one long gentle line: the four pairs of reindeer in front, the sleigh following behind them on its traces with Santa sitting in it. The lead pair touches down first and trots, the other pairs follow, then the sleigh&#x27;s runners touch the snowy cobblestones with a soft hiss and a spray of fine powder snow. The team slows down and stops, the sleigh right in front of the café door, the lead pair close to the camera.
+
+HARD CUT. SHOT 2 (6.0-9.5 s) extreme close-up, static, of the lead reindeer&#x27;s head: thick dense winter fur with snowflakes caught in it, warm breath steaming out of its moist nostrils, frost on its whiskers, its big dark eye blinks slowly. It snorts softly and shakes its head once, the brass bell on its red bridle jingles.
+
+HARD CUT. SHOT 3 (9.5-12.5 s) close-up, static, on the side of the sleigh: Santa&#x27;s right hand in a black leather glove grips the curved polished rail, the leather creases as he puts his weight on it, and he calmly swings himself down out of the sleigh. Only his arm, red sleeve with white fur cuff and the rail are in frame.
+
+HARD CUT. SHOT 4 (12.5-15.0 s) low close-up at ground level on the two snowy stone steps of the café entrance: his black leather boots step onto the step, he stamps twice, clumps of snow fall from the boots and scatter on the stone.
+
+HARD CUT. SHOT 5 (15.0-17.0 s) medium shot from the side at the café door (image 4): Santa stands on the top step beside the door, smiles, and reaches his gloved right hand up to the golden bell.
+
+HARD CUT. SHOT 6 (17.0-19.0 s) extreme close-up, static, of the shiny golden brass Christmas bell with its red velvet bow: his gloved fingers pull the red cord, the bell swings and rings with one bright, clear tone, warm light glints on the gold.
+
+HARD CUT. SHOT 7 (19.0-23.0 s) medium-wide, static, inside the decorated corner from image 5: Santa is already standing at the round table in front of the leather corner bench, the lit Christmas tree beside him, facing the camera. He lets out a contented breath, slowly sits down on the bench and rests both gloved hands on the table.
+
+HARD CUT. SHOT 8 (23.0-26.0 s) close-up, static, of his face and beard: his gloved right hand slowly strokes down his long white beard from chin to chest, his eyes crinkle into a warm smile, the Christmas lights soft and blurred behind him.
+
+HARD CUT. SHOT 9 (26.0-45.0 s) medium close-up at his eye level, framed from the chest up, very slow push-in, the Christmas tree lights soft behind him. 26.0-26.5 s: he looks straight into the lens with warm, twinkling eyes. 26.5-42.5 s: he says calmly in German, in a deep, warm, slightly raspy grandfatherly voice, with precise natural lip sync and natural mouth shapes, with short pauses between the sentences: &quot;Was für ein Jahr. Danke für jede Begegnung hier im Café Central. Möge das Licht der Heiligen Nacht eure Herzen wärmen. Frohe Weihnachten!&quot; He pronounces &quot;Central&quot; the German way, like &quot;Zentrahl&quot;. 42.5-45.0 s: he gives a small nod and a gentle wink, the candle flames flicker.
+
+Sound: only real sound and his voice. Soft wind and falling snow, jingling harness bells and the hiss of the runners in shot 1, the reindeer snort in shot 2, leather creak in shot 3, the stamping and crunch of snow in shot 4, the one bright ring of the golden bell in shot 6 that rings on softly into shot 7, then a quiet cozy room with faint crackling candles for his words. No music. No text, no logos, no subtitles. Keep Santa&#x27;s face, beard, suit, hat, gloves and boots exactly the same in every shot, and keep the café exactly as in images 4 and 5.”</span></li><li><span>Step 4: Check the price before you click, then run it once. Look at the order of the reindeer, the faces and the hands before you change anything.</span></li><li><span>What went wrong before: my first prompt asked for one single unbroken take. Reindeer flew beside and behind the sleigh, and Santa jumped from back view to front view when the camera had to move around him. Separate shots with hard cuts and a camera that stays in place solved it.</span></li></ol></section>
+  <section><h2>What it is</h2><p>A 45-second Christmas film for a real café, made with Happy Wan on Higgsfield: five reference pictures, one prompt with nine shots.</p></section>
+  <section><h2>What it can do</h2><ul class="kann"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>One picture that only shows the order keeps the reindeer in front of the sleigh.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Exact seconds for every shot tell the model when to cut.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A static camera avoids the jump from back view to front view.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sound and the spoken line come with the same generation.</span></li></ul></section>
+  <section><h2>What it costs</h2><p class="kosten"><strong>Good to know:</strong> On December 29, 2026 Higgsfield&#x27;s cost estimate showed 180 credits for 45 seconds of Happy Wan in 1080p. Check the price in the tool before you generate.</p></section>
+  <section><h2>A look inside</h2><div class="galerie"><img src="bild2.jpg" alt="Screenshot of Higgsfield" loading="lazy"><img src="bild3.jpg" alt="Screenshot of Higgsfield" loading="lazy"><img src="bild4.jpg" alt="Screenshot of Higgsfield" loading="lazy"></div></section>
+  <section><h2>Official links</h2><ul class="links"><li><a href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener"><span>Higgsfield (affiliate link)</span><small>higgsfield.ai</small></a></li></ul></section>
+  <section><h2>How this reel was made</h2><ul class="links"><li><a href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener sponsored"><span>The Christmas film: Happy Wan on Higgsfield</span><small>Partner link</small></a></li></ul><p class="quellen">Partner links: I may earn a commission if you sign up. It costs you nothing extra.</p></section>
+  <footer><p>Featured in the <a href="https://www.instagram.com/icelectrico/">@icelectrico</a> reel from 29 Dec 2026. Facts come from the official pages listed above.</p></footer>
+</main>
+</body>
+</html>
