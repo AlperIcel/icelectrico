@@ -1,5 +1,76 @@
 [
  {
+  "folge": "h-eye",
+  "wort": "EYE",
+  "tool": "Higgsfield",
+  "link": "https://higgsfield.ai?fpr=alper-cda161",
+  "datum": "2026-12-29",
+  "bilder": [
+   "bild1.jpg",
+   "bild2.jpg",
+   "bild3.jpg",
+   "bild4.jpg"
+  ],
+  "seite": {
+   "thema": "Video",
+   "untertitel": "One camera flight into my own eye: the grey 3D layout, the settings and both full prompts.",
+   "start_titel": "The eye flight, step by step",
+   "start": [
+    "Step 1: Make three pictures of your face. One sharp front portrait, one sheet with front, three-quarter and side view, and one sheet with close-ups of your eye, eyebrow, lips and beard. Use the same light in all of them.",
+    "Step 2: Build a plain 3D head in Blender (it is free). Any simple head works. Keep it grey and blocky: no skin colour, no beard, no eyebrows, no lashes. Two eyeballs with a dark pupil are enough.",
+    "Step 3: Animate one camera, 28 seconds at 24 fps, 16:9. My stations: face 0 s, chin 1.5 s, lips 3.5 s, nose 5.5 s, eye 9.5 s, blink 13.5 s, forehead 14.5 s, hair 17.5 s, dive to the other eye 21 s, iris 22 s, pupil 26 s, black 27 s. For the iris I built a small landscape of smooth ridges around a black hole. Render it as a normal video.",
+    "Step 4: Cut the grey video in two: 0 to 16 seconds and 16 to 28 seconds.",
+    "Step 5: Test first. On Higgsfield pick Muse Video 2.0, 16:9, and run only the first 5 seconds with your three pictures and the grey video as references. If the face isn't you, make the grey head simpler before you spend more.",
+    "Step 6: Part one, 16 seconds. References: front portrait, three-side sheet, close-up sheet, grey video 0 to 16. Change the description of the man to yourself. Prompt: “Real live-action macro footage of a real man, filmed with a cinema camera. The man is exactly the person in the photo @Image1: identical face, face shape, hairline, black wavy hair with short faded sides, eyes, nose, ears, thick bushy dark moustache, soul patch and short beard. @Image2 shows the same man from three sides, @Image3 shows real close-ups of his eye, eyebrow, moustache, lips, ear and beard.\n\n@Video1 is only a camera guide made with a crude grey dummy. Take from it only the camera movement, the framing and the timing, second by second. Do not copy the look or the shape of the dummy: its face, hair, brows and grey facets are placeholders. The real man from the photos stands in its place. The grey dummy has no beard, brows or lashes, the real man has his own from the photos.\n\nHorizontal 16:9, 16 seconds, one single continuous shot without a cut, the camera never stops gliding. Plain dark grey studio wall behind him, grey crew-neck T-shirt, one large softbox from the upper left with soft falloff. He stands still, calm, mouth closed. Macro lens, shallow depth of field, crisp focus on the nearest surface, real skin with pores, tiny hairs and a slight oil shine.\n\n0-1 s: portrait, head and shoulders, he looks into the lens, then the camera suddenly rushes at his face.\n1-3 s: under the chin looking up, short beard stubble, every cut hair growing from its own pore.\n3-5 s: across the closed lips, fine vertical grooves, a thin wet line between them, coarse black moustache hairs hanging over the upper lip.\n5-7 s: past the nostril and around the tip of the nose from the side, open pores, fine fair down.\n7-9 s: up over the bridge of the nose until both eyes and both eyebrows are in the picture.\n9-13 s: over to the eye on the right side of the frame, closer and closer until the open eye fills the picture: dark brown iris with fine amber radial fibres, the softbox reflected on the wet cornea, single curved lashes, fine red veins in the white of the eye. The eye stays wide open until second 13.3.\n13.3-14 s: he blinks once, the upper lid with its lashes sweeps down and up again.\n14-16 s: up through the dark eyebrow hairs like reeds, then over the forehead with fine pores and peach fuzz, the black hairline appears above.\n\nSOUND: quiet studio room tone, soft close whooshes following the camera, one tiny wet blink at 13.5 s. No speech, no music.”",
+    "Step 7: Part two, 12 seconds. Use the extend mode. References: your finished part one first, then the grey video 16 to 28, then the same three pictures. Prompt: “Continue @Video1 seamlessly from its last frame for 12 more seconds: the same real man, same light, same dark grey studio, same macro lens, the camera keeps gliding without a cut and without a pause.\n\n@Video2 is only a camera guide for these 12 seconds, made with a crude grey dummy. Take from it only the camera movement, the framing and the timing, second by second. Do not copy the look or the shape of the dummy: grey facets, hair wires and stripes are placeholders. The real man is the person from the photos @Image1, @Image2 and @Image3: identical face, thick dark eyebrows, black wavy hair with short faded sides, dark brown eyes.\n\nReal live-action macro footage, one single continuous shot, crisp focus on the nearest surface, shallow depth of field, real skin and real hair, no CGI look.\n\n0-1.5 s: over the forehead with fine pores to the natural black hairline.\n1.5-3.8 s: right through his black wavy hair, thick shiny soft strands sweeping past the lens like tall grass, filling the frame.\n3.8-5 s: out of the hair above his head, looking down on the hair and forehead, then diving down over the forehead, faster and faster.\n5-6.3 s: straight to the open eye on the left side of the frame, brow above it, the eye grows until it fills the picture. The eye stays open.\n6.3-7 s: through the clear wet cornea, the dark brown iris with fine amber radial fibres fills the whole frame around the round black pupil in the centre.\n7-10 s: the camera drops down onto the iris and flies low through it like through a canyon: glossy wet amber and dark brown living tissue, walls and valleys made of thousands of fine silky translucent fibres like combed wet silk, tiny glistening droplets, soft light shining through. The black pupil waits at the end of the valley.\n10-11 s: over the last ridge, the deep black pupil opens in front of the lens and grows until it swallows the picture.\n11.3-12 s: pure, empty, complete black.\n\nSOUND: soft close whooshes following the camera, rustling hair, a rising rush while diving, a wet plunge, a deep low rumble inside the iris, then silence. No speech, no music.”",
+    "Step 8: Put both parts one after the other. In my film you can't see the join.",
+    "What went wrong: my first 3D head had colours, a beard and hair, and the AI copied that puppet instead of my face. And after the hair the camera lost up and down for a moment, look closely at second 21. Next time I would add this line to part two: the face always stays upright, hair at the top, nose pointing down."
+   ],
+   "was_es_ist": "Higgsfield is an online studio that gives you many AI video models in one place. I used Muse Video 2.0 there, which takes pictures and a video as references.",
+   "kann": [
+    "Muse Video 2.0 makes clips from 4 to 30 seconds with sound",
+    "It takes pictures for the face and a video for the camera path",
+    "Extend mode continues a finished clip"
+   ],
+   "anwendungen": [],
+   "kosten": "On 29 December 2026 Muse Video 2.0 cost me 1 credit per second on Higgsfield, so the final 28 seconds cost 28 credits. My tests and one failed take cost 33 more. Prices change, check before you click.",
+   "anbieter": null,
+   "links": [
+    {
+     "titel": "Higgsfield (partner link)",
+     "url": "https://higgsfield.ai?fpr=alper-cda161"
+    },
+    {
+     "titel": "Blender",
+     "url": "https://www.blender.org"
+    }
+   ],
+   "quellen": [],
+   "gemacht_mit": [
+    {
+     "name": "Higgsfield (Muse Video 2.0)",
+     "rolle": "AI film and sound",
+     "url": "https://higgsfield.ai?fpr=alper-cda161"
+    },
+    {
+     "name": "Blender",
+     "rolle": "3D layout",
+     "url": "https://www.blender.org"
+    },
+    {
+     "name": "ChatGPT",
+     "rolle": "Cover picture",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "name": "HeyGen",
+     "rolle": "My talking clone, voice and music",
+     "url": "https://www.heygen.com"
+    }
+   ]
+  }
+ },
+ {
   "folge": "h-super-power",
   "wort": "POWER",
   "tool": "OmniRogue",

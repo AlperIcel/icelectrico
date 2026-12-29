@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higgsfield – what it is and how to start | @icelectrico</title>
+<meta name="description" content="One camera flight into my own eye: the grey 3D layout, the settings and both full prompts.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070B12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070B12; --flaeche: #0E1624; --linie: #1B283B; --text: #EAF0F8; --leise: #8494AB; --mittel: #B9C5D6;
+    --akzent: #5CC8FF; --sans: Inter, system-ui, sans-serif; --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--text); font: 400 17px/1.6 var(--sans);
+    background: radial-gradient(120% 50% at 70% -10%, #0F2240 0%, var(--bg) 55%) fixed, var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 16px 72px; }
+  a { color: var(--akzent); }
+  a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 4px; }
+  .zurueck { display: inline-block; color: var(--leise); text-decoration: none; font-weight: 500; font-size: 15px; margin-bottom: 26px; }
+  .zurueck:hover { color: var(--text); }
+  .chip { display: inline-block; font-size: 13px; font-weight: 600; color: var(--akzent); background: rgba(92, 200, 255, .12);
+    border: 1px solid rgba(92, 200, 255, .3); border-radius: 999px; padding: 3px 11px; }
+  .wort { font-family: var(--serif); color: var(--akzent); font-size: 16px; margin-left: 10px; }
+  h1 { font-size: clamp(36px, 10vw, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; margin: 16px 0 12px; overflow-wrap: anywhere; }
+  .untertitel { font-size: clamp(18px, 4.6vw, 22px); line-height: 1.4; color: var(--mittel); margin: 0 0 24px; max-width: 28em; }
+  .knoepfe { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  .los { display: inline-block; font-weight: 600; color: #04121F; background: var(--akzent); border-radius: 12px; padding: 14px 20px; text-decoration: none; }
+  .los:hover { background: #8DDBFF; }
+  .von { color: var(--leise); font-size: 15px; }
+  .von a { color: var(--text); }
+  .titelbild { margin: 32px 0 8px; border-radius: 18px; overflow: hidden; border: 1px solid var(--linie);
+    box-shadow: 0 24px 70px -20px rgba(31, 107, 255, .45); max-height: 420px; }
+  .titelbild img { display: block; width: 100%; height: auto; }
+  section { margin-top: 52px; }
+  h2 { font-size: 24px; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 16px; }
+  p { margin: 0 0 12px; max-width: 36em; }
+  .kann { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .kann li { display: flex; gap: 12px; align-items: flex-start; }
+  .kann svg { flex: none; width: 22px; height: 22px; margin-top: 2px; color: var(--akzent); }
+  .ideen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 620px) { .ideen { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } .ideen > :first-child { grid-row: span 2; } }
+  .idee { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px; }
+  .idee h3 { font-size: 17px; margin: 0 0 6px; }
+  .idee p { color: var(--mittel); font-size: 16px; margin: 0; }
+  .schritte { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 14px; }
+  .schritte li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+  .schritte li::before { content: counter(s); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid rgba(92, 200, 255, .45); color: var(--akzent); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .schritte li span { padding-top: 4px; }
+  .kosten { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 16px; padding: 18px 20px; color: var(--mittel); }
+  .kosten strong { color: var(--text); }
+  .galerie { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .galerie img { flex: none; width: 72%; max-width: 360px; border-radius: 14px; border: 1px solid var(--linie); scroll-snap-align: start; }
+  .links { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .links a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 1px solid var(--linie); border-radius: 12px;
+    color: var(--text); text-decoration: none; background: var(--flaeche); }
+  .links a:hover { border-color: #2E4260; }
+  .links small { color: var(--leise); overflow-wrap: anywhere; text-align: right; }
+  .quellen { font-size: 14px; color: var(--leise); }
+  .quellen a { color: var(--leise); overflow-wrap: anywhere; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--linie); color: var(--leise); font-size: 14px; }
+  footer a { color: var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <a class="zurueck" href="../../">&larr; All tools</a>
+  <div><span class="chip">Video</span><span class="wort">EYE</span></div>
+  <h1>Higgsfield</h1>
+  <p class="untertitel">One camera flight into my own eye: the grey 3D layout, the settings and both full prompts.</p>
+  <div class="knoepfe">
+    <a class="los" href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener">Open Higgsfield</a>
+    <span class="von">Partner link: I may earn a commission if you sign up. It costs you nothing extra.</span>
+  </div>
+  <div class="titelbild"><img src="bild1.jpg" alt="Screenshot of Higgsfield"></div>
+  <section><h2>The eye flight, step by step</h2><ol class="schritte"><li><span>Step 1: Make three pictures of your face. One sharp front portrait, one sheet with front, three-quarter and side view, and one sheet with close-ups of your eye, eyebrow, lips and beard. Use the same light in all of them.</span></li><li><span>Step 2: Build a plain 3D head in Blender (it is free). Any simple head works. Keep it grey and blocky: no skin colour, no beard, no eyebrows, no lashes. Two eyeballs with a dark pupil are enough.</span></li><li><span>Step 3: Animate one camera, 28 seconds at 24 fps, 16:9. My stations: face 0 s, chin 1.5 s, lips 3.5 s, nose 5.5 s, eye 9.5 s, blink 13.5 s, forehead 14.5 s, hair 17.5 s, dive to the other eye 21 s, iris 22 s, pupil 26 s, black 27 s. For the iris I built a small landscape of smooth ridges around a black hole. Render it as a normal video.</span></li><li><span>Step 4: Cut the grey video in two: 0 to 16 seconds and 16 to 28 seconds.</span></li><li><span>Step 5: Test first. On Higgsfield pick Muse Video 2.0, 16:9, and run only the first 5 seconds with your three pictures and the grey video as references. If the face isn&#x27;t you, make the grey head simpler before you spend more.</span></li><li><span>Step 6: Part one, 16 seconds. References: front portrait, three-side sheet, close-up sheet, grey video 0 to 16. Change the description of the man to yourself. Prompt: “Real live-action macro footage of a real man, filmed with a cinema camera. The man is exactly the person in the photo @Image1: identical face, face shape, hairline, black wavy hair with short faded sides, eyes, nose, ears, thick bushy dark moustache, soul patch and short beard. @Image2 shows the same man from three sides, @Image3 shows real close-ups of his eye, eyebrow, moustache, lips, ear and beard.
+
+@Video1 is only a camera guide made with a crude grey dummy. Take from it only the camera movement, the framing and the timing, second by second. Do not copy the look or the shape of the dummy: its face, hair, brows and grey facets are placeholders. The real man from the photos stands in its place. The grey dummy has no beard, brows or lashes, the real man has his own from the photos.
+
+Horizontal 16:9, 16 seconds, one single continuous shot without a cut, the camera never stops gliding. Plain dark grey studio wall behind him, grey crew-neck T-shirt, one large softbox from the upper left with soft falloff. He stands still, calm, mouth closed. Macro lens, shallow depth of field, crisp focus on the nearest surface, real skin with pores, tiny hairs and a slight oil shine.
+
+0-1 s: portrait, head and shoulders, he looks into the lens, then the camera suddenly rushes at his face.
+1-3 s: under the chin looking up, short beard stubble, every cut hair growing from its own pore.
+3-5 s: across the closed lips, fine vertical grooves, a thin wet line between them, coarse black moustache hairs hanging over the upper lip.
+5-7 s: past the nostril and around the tip of the nose from the side, open pores, fine fair down.
+7-9 s: up over the bridge of the nose until both eyes and both eyebrows are in the picture.
+9-13 s: over to the eye on the right side of the frame, closer and closer until the open eye fills the picture: dark brown iris with fine amber radial fibres, the softbox reflected on the wet cornea, single curved lashes, fine red veins in the white of the eye. The eye stays wide open until second 13.3.
+13.3-14 s: he blinks once, the upper lid with its lashes sweeps down and up again.
+14-16 s: up through the dark eyebrow hairs like reeds, then over the forehead with fine pores and peach fuzz, the black hairline appears above.
+
+SOUND: quiet studio room tone, soft close whooshes following the camera, one tiny wet blink at 13.5 s. No speech, no music.”</span></li><li><span>Step 7: Part two, 12 seconds. Use the extend mode. References: your finished part one first, then the grey video 16 to 28, then the same three pictures. Prompt: “Continue @Video1 seamlessly from its last frame for 12 more seconds: the same real man, same light, same dark grey studio, same macro lens, the camera keeps gliding without a cut and without a pause.
+
+@Video2 is only a camera guide for these 12 seconds, made with a crude grey dummy. Take from it only the camera movement, the framing and the timing, second by second. Do not copy the look or the shape of the dummy: grey facets, hair wires and stripes are placeholders. The real man is the person from the photos @Image1, @Image2 and @Image3: identical face, thick dark eyebrows, black wavy hair with short faded sides, dark brown eyes.
+
+Real live-action macro footage, one single continuous shot, crisp focus on the nearest surface, shallow depth of field, real skin and real hair, no CGI look.
+
+0-1.5 s: over the forehead with fine pores to the natural black hairline.
+1.5-3.8 s: right through his black wavy hair, thick shiny soft strands sweeping past the lens like tall grass, filling the frame.
+3.8-5 s: out of the hair above his head, looking down on the hair and forehead, then diving down over the forehead, faster and faster.
+5-6.3 s: straight to the open eye on the left side of the frame, brow above it, the eye grows until it fills the picture. The eye stays open.
+6.3-7 s: through the clear wet cornea, the dark brown iris with fine amber radial fibres fills the whole frame around the round black pupil in the centre.
+7-10 s: the camera drops down onto the iris and flies low through it like through a canyon: glossy wet amber and dark brown living tissue, walls and valleys made of thousands of fine silky translucent fibres like combed wet silk, tiny glistening droplets, soft light shining through. The black pupil waits at the end of the valley.
+10-11 s: over the last ridge, the deep black pupil opens in front of the lens and grows until it swallows the picture.
+11.3-12 s: pure, empty, complete black.
+
+SOUND: soft close whooshes following the camera, rustling hair, a rising rush while diving, a wet plunge, a deep low rumble inside the iris, then silence. No speech, no music.”</span></li><li><span>Step 8: Put both parts one after the other. In my film you can&#x27;t see the join.</span></li><li><span>What went wrong: my first 3D head had colours, a beard and hair, and the AI copied that puppet instead of my face. And after the hair the camera lost up and down for a moment, look closely at second 21. Next time I would add this line to part two: the face always stays upright, hair at the top, nose pointing down.</span></li></ol></section>
+  <section><h2>What it is</h2><p>Higgsfield is an online studio that gives you many AI video models in one place. I used Muse Video 2.0 there, which takes pictures and a video as references.</p></section>
+  <section><h2>What it can do</h2><ul class="kann"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Muse Video 2.0 makes clips from 4 to 30 seconds with sound</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>It takes pictures for the face and a video for the camera path</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Extend mode continues a finished clip</span></li></ul></section>
+  <section><h2>What it costs</h2><p class="kosten"><strong>Good to know:</strong> On 29 December 2026 Muse Video 2.0 cost me 1 credit per second on Higgsfield, so the final 28 seconds cost 28 credits. My tests and one failed take cost 33 more. Prices change, check before you click.</p></section>
+  <section><h2>A look inside</h2><div class="galerie"><img src="bild2.jpg" alt="Screenshot of Higgsfield" loading="lazy"><img src="bild3.jpg" alt="Screenshot of Higgsfield" loading="lazy"><img src="bild4.jpg" alt="Screenshot of Higgsfield" loading="lazy"></div></section>
+  <section><h2>Official links</h2><ul class="links"><li><a href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener"><span>Higgsfield (partner link)</span><small>higgsfield.ai</small></a></li><li><a href="https://www.blender.org" target="_blank" rel="noopener"><span>Blender</span><small>blender.org</small></a></li></ul></section>
+  <section><h2>How this reel was made</h2><ul class="links"><li><a href="https://higgsfield.ai?fpr=alper-cda161" target="_blank" rel="noopener sponsored"><span>AI film and sound: Higgsfield (Muse Video 2.0)</span><small>Partner link</small></a></li><li><a href="https://www.blender.org" target="_blank" rel="noopener"><span>3D layout: Blender</span><small>blender.org</small></a></li><li><a href="https://chatgpt.com" target="_blank" rel="noopener"><span>Cover picture: ChatGPT</span><small>chatgpt.com</small></a></li><li><a href="https://www.heygen.com" target="_blank" rel="noopener"><span>My talking clone, voice and music: HeyGen</span><small>heygen.com</small></a></li></ul><p class="quellen">Partner links: I may earn a commission if you sign up. It costs you nothing extra.</p></section>
+  <footer><p>Featured in the <a href="https://www.instagram.com/icelectrico/">@icelectrico</a> reel from 29 Dec 2026. Facts come from the official pages listed above.</p></footer>
+</main>
+</body>
+</html>
